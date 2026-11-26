@@ -48,76 +48,70 @@
 <main class="wrap">
   <h1 id="research">Research</h1>
 
-<p>Our group designs and builds wireless networking and mobile computing systems, validated through end-to-end implementations on custom hardware or off-the-shelf equipment. Below are the major research themes and selected publications from each project direction. The complete list lives on the <a href="/publications/">Publications</a> page.</p>
+<p>Our group designs and builds wireless networking and mobile computing systems, validated through end-to-end implementations on custom hardware or off-the-shelf equipment. Our work is organized around three directions: <strong>AI for Wireless</strong>, which uses learning to model, design, and run radio systems; <strong>Wireless for AI</strong>, which turns radios into the senses, the compute, and the infrastructure of AI systems; and <strong>Pervasive Low-Power IoT</strong>, the connectivity fabric that grounds both in the physical world. Below are the major themes and selected publications from each. The complete list lives on the <a href="/publications/">Publications</a> page.</p>
 
 <figure class="research-fig">
 <div class="fig-scroll"><svg viewBox="0 0 880 300" xmlns="http://www.w3.org/2000/svg" fill="#1c2025" role="img" aria-labelledby="ov-title">
-  <title id="ov-title">Research overview: three stacked layers (AI-native wireless and radio twins, intelligent sensing, ubiquitous IoT networks) grounded in the physical world, with IoT security spanning all layers.</title>
+  <title id="ov-title">Research overview: AI for Wireless and Wireless for AI form a loop, both built on pervasive low-power IoT that connects the physical world.</title>
   <defs>
     <marker id="ov-ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a94a3" /></marker>
   </defs>
-  <!-- layer: AI-native -->
-  <rect x="10" y="14" width="690" height="64" rx="10" fill="#eaf1fa" stroke="#c9d8ec" />
-  <rect x="10" y="14" width="6" height="64" rx="3" fill="#1d4f8f" />
-  <text x="30" y="41" class="rf-h">AI-Native Wireless &amp; Radio Twins</text>
-  <text x="30" y="61" class="rf-t">model · simulate · reason · act</text>
+  <!-- AI for Wireless -->
+  <rect x="10" y="14" width="370" height="136" rx="10" fill="#eaf1fa" stroke="#c9d8ec" />
+  <rect x="10" y="14" width="6" height="136" rx="3" fill="#1d4f8f" />
+  <text x="30" y="41" class="rf-h">AI for Wireless</text>
+  <text x="30" y="61" class="rf-t">AI that models, designs &amp; runs radios</text>
   <g font-size="12" font-weight="600" style="fill:#1d4f8f">
-    <rect x="320" y="34" width="87" height="24" rx="12" fill="#fff" stroke="#9db8dc" /><text x="363.5" y="50" text-anchor="middle">Radio twins</text>
-    <rect x="415" y="34" width="81" height="24" rx="12" fill="#fff" stroke="#9db8dc" /><text x="455.5" y="50" text-anchor="middle">LLM agents</text>
-    <rect x="504" y="34" width="131" height="24" rx="12" fill="#fff" stroke="#9db8dc" /><text x="569.5" y="50" text-anchor="middle">Neural ray tracing</text>
+    <rect x="30" y="78" width="87" height="24" rx="12" fill="#fff" stroke="#9db8dc" /><text x="73.5" y="94" text-anchor="middle">Radio twins</text>
+    <rect x="125" y="78" width="81" height="24" rx="12" fill="#fff" stroke="#9db8dc" /><text x="165.5" y="94" text-anchor="middle">LLM agents</text>
+    <rect x="214" y="78" width="131" height="24" rx="12" fill="#fff" stroke="#9db8dc" /><text x="279.5" y="94" text-anchor="middle">Neural ray tracing</text>
+    <rect x="30" y="110" width="92" height="24" rx="12" fill="#fff" stroke="#9db8dc" /><text x="76" y="126" text-anchor="middle">Localization</text>
+    <rect x="130" y="110" width="108" height="24" rx="12" fill="#fff" stroke="#9db8dc" /><text x="184" y="126" text-anchor="middle">Communication</text>
   </g>
-  <!-- gap labels -->
-  <line x1="36" y1="95" x2="36" y2="82" stroke="#8a94a3" stroke-width="1.5" marker-end="url(#ov-ah)" />
-  <text x="46" y="92" class="rf-m">sensed data and synthetic data feed learning; learned models drive sensing and control</text>
-  <!-- layer: sensing -->
-  <rect x="10" y="98" width="690" height="64" rx="10" fill="#e6f3ec" stroke="#c3e0cf" />
-  <rect x="10" y="98" width="6" height="64" rx="3" fill="#2f7d5b" />
-  <text x="30" y="125" class="rf-h">Intelligent Sensing</text>
-  <text x="30" y="145" class="rf-t">perceive people, activities &amp; surroundings</text>
+  <!-- loop arrows -->
+  <path d="M386,70 H492" fill="none" stroke="#8a94a3" stroke-width="1.5" marker-end="url(#ov-ah)" />
+  <text x="440" y="60" text-anchor="middle" class="rf-m">smarter radios</text>
+  <path d="M494,104 H388" fill="none" stroke="#8a94a3" stroke-width="1.5" marker-end="url(#ov-ah)" />
+  <text x="440" y="122" text-anchor="middle" class="rf-m">data &amp; perception</text>
+  <!-- Wireless for AI -->
+  <rect x="500" y="14" width="370" height="136" rx="10" fill="#e6f3ec" stroke="#c3e0cf" />
+  <rect x="500" y="14" width="6" height="136" rx="3" fill="#2f7d5b" />
+  <text x="520" y="41" class="rf-h">Wireless for AI</text>
+  <text x="520" y="61" class="rf-t">radios as AI's senses, compute &amp; infrastructure</text>
   <g font-size="12" font-weight="600" style="fill:#2f7d5b">
-    <rect x="320" y="118" width="50" height="24" rx="12" fill="#fff" stroke="#a5d0b8" /><text x="345" y="134" text-anchor="middle">Radio</text>
-    <rect x="378" y="118" width="68" height="24" rx="12" fill="#fff" stroke="#a5d0b8" /><text x="412" y="134" text-anchor="middle">Acoustic</text>
-    <rect x="454" y="118" width="75" height="24" rx="12" fill="#fff" stroke="#a5d0b8" /><text x="491.5" y="134" text-anchor="middle">Vibration</text>
-    <rect x="537" y="118" width="87" height="24" rx="12" fill="#fff" stroke="#a5d0b8" /><text x="580.5" y="134" text-anchor="middle">RF + vision</text>
+    <rect x="520" y="78" width="122" height="24" rx="12" fill="#fff" stroke="#a5d0b8" /><text x="581" y="94" text-anchor="middle">Wireless sensing</text>
+    <rect x="650" y="78" width="87" height="24" rx="12" fill="#fff" stroke="#a5d0b8" /><text x="693.5" y="94" text-anchor="middle">RF + vision</text>
+    <rect x="520" y="110" width="88" height="24" rx="12" fill="#fff" stroke="#a5d0b8" /><text x="564" y="126" text-anchor="middle">Physical AI</text>
+    <rect x="616" y="110" width="130" height="24" rx="12" fill="#fff" stroke="#a5d0b8" /><text x="681" y="126" text-anchor="middle">In-sensor compute</text>
+    <rect x="754" y="110" width="64" height="24" rx="12" fill="#fff" stroke="#a5d0b8" /><text x="786" y="126" text-anchor="middle">AI-RAN</text>
   </g>
-  <line x1="36" y1="179" x2="36" y2="166" stroke="#8a94a3" stroke-width="1.5" marker-end="url(#ov-ah)" />
-  <text x="46" y="176" class="rf-m">connectivity and raw signals from billions of low-power devices</text>
-  <!-- layer: IoT -->
-  <rect x="10" y="182" width="690" height="64" rx="10" fill="#fbeee6" stroke="#efd0bd" />
-  <rect x="10" y="182" width="6" height="64" rx="3" fill="#c0642b" />
-  <text x="30" y="209" class="rf-h">Ubiquitous IoT Network</text>
-  <text x="30" y="229" class="rf-t">near-zero-power connectivity everywhere</text>
+  <!-- IoT feeds both -->
+  <line x1="36" y1="174" x2="36" y2="154" stroke="#8a94a3" stroke-width="1.5" marker-end="url(#ov-ah)" />
+  <line x1="526" y1="174" x2="526" y2="154" stroke="#8a94a3" stroke-width="1.5" marker-end="url(#ov-ah)" />
+  <text x="46" y="168" class="rf-m">connectivity and raw signals from billions of low-power devices</text>
+  <!-- Pervasive IoT -->
+  <rect x="10" y="178" width="860" height="64" rx="10" fill="#fbeee6" stroke="#efd0bd" />
+  <rect x="10" y="178" width="6" height="64" rx="3" fill="#c0642b" />
+  <text x="30" y="205" class="rf-h">Pervasive Low-Power IoT</text>
+  <text x="30" y="225" class="rf-t">near-zero-power connectivity everywhere</text>
   <g font-size="12" font-weight="600" style="fill:#a8442c">
-    <rect x="320" y="202" width="106" height="24" rx="12" fill="#fff" stroke="#e8b99c" /><text x="373" y="218" text-anchor="middle">Efficient RFID</text>
-    <rect x="434" y="202" width="125" height="24" rx="12" fill="#fff" stroke="#e8b99c" /><text x="496.5" y="218" text-anchor="middle">Challenging media</text>
-    <rect x="567" y="202" width="119" height="24" rx="12" fill="#fff" stroke="#e8b99c" /><text x="626.5" y="218" text-anchor="middle">Cross-technology</text>
+    <rect x="390" y="198" width="106" height="24" rx="12" fill="#fff" stroke="#e8b99c" /><text x="443" y="214" text-anchor="middle">Efficient RFID</text>
+    <rect x="504" y="198" width="125" height="24" rx="12" fill="#fff" stroke="#e8b99c" /><text x="566.5" y="214" text-anchor="middle">Challenging media</text>
+    <rect x="637" y="198" width="119" height="24" rx="12" fill="#fff" stroke="#e8b99c" /><text x="696.5" y="214" text-anchor="middle">Cross-technology</text>
+    <rect x="764" y="198" width="94" height="24" rx="12" fill="#fff" stroke="#e8b99c" /><text x="811" y="214" text-anchor="middle">Trustworthy</text>
   </g>
-  <!-- security column -->
-  <g stroke="#b3bcc8" stroke-dasharray="3 3">
-    <line x1="700" y1="46" x2="716" y2="46" /><line x1="700" y1="130" x2="716" y2="130" /><line x1="700" y1="214" x2="716" y2="214" />
-  </g>
-  <rect x="716" y="14" width="154" height="232" rx="10" fill="#f1f3f6" stroke="#c9cfd8" />
-  <text x="793" y="41" text-anchor="middle" class="rf-h">IoT Security</text>
-  <text x="793" y="60" text-anchor="middle" class="rf-t">trust across every layer</text>
-  <g font-size="12" font-weight="600" style="fill:#3d4652">
-    <rect x="733" y="76" width="120" height="24" rx="12" fill="#fff" stroke="#c9cfd8" /><text x="793" y="92" text-anchor="middle">Side channels</text>
-    <rect x="733" y="108" width="120" height="24" rx="12" fill="#fff" stroke="#c9cfd8" /><text x="793" y="124" text-anchor="middle">Fingerprinting</text>
-    <rect x="733" y="140" width="120" height="24" rx="12" fill="#fff" stroke="#c9cfd8" /><text x="793" y="156" text-anchor="middle">Metasurfaces</text>
-  </g>
-  <path d="M793,180 L815,188 V203 C815,216 805,224 793,229 C781,224 771,216 771,203 V188 Z" fill="#5b6470" />
-  <path d="M783,204 l7,7 l13,-14" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
   <!-- physical world -->
-  <line x1="36" y1="262" x2="36" y2="250" stroke="#8a94a3" stroke-width="1.5" marker-end="url(#ov-ah)" />
+  <line x1="36" y1="262" x2="36" y2="246" stroke="#8a94a3" stroke-width="1.5" marker-end="url(#ov-ah)" />
   <rect x="10" y="262" width="860" height="30" rx="8" fill="#fafbfc" stroke="#c9cfd8" stroke-dasharray="5 4" />
   <text x="440" y="282" text-anchor="middle" class="rf-t">Physical world — people · homes · buildings · concrete · water · the human body</text>
 </svg>
 </div>
-<figcaption>How the four themes fit together: low-power IoT networks connect the physical world, sensing turns its signals into understanding, AI-native radio twins model and reason about it, and security keeps every layer trustworthy.</figcaption>
+<figcaption>How the three directions fit together: AI makes radios smarter, radios give AI perception, compute, and infrastructure, and pervasive low-power IoT connects both to the physical world.</figcaption>
 </figure>
 
-<h2 id="ai-native-wireless-and-radio-twins">AI-Native Wireless and Radio Twins</h2>
+<h2 id="ai-for-wireless">AI for Wireless</h2>
 
-<p>Future wireless systems will be extraordinarily complex, and we believe AI should be designed into them from the ground up rather than bolted on afterward — an <em>AI-native</em> approach in which learning is a first-class part of how a system communicates and senses. Much like robotics, wireless has to cope with data that is scarce, high-dimensional, and highly diverse, largely because the radio environment itself is so complex. Our work therefore starts by building <em>radio twins</em>: physics-grounded, learnable simulations of the wireless environment that can generate large amounts of synthetic data on demand. On top of this foundation, we design AI-native wireless networks and AI-native wireless sensing systems that can be trained from synthetic data, real-world measurements, or both — for example, predicting mmWave beams for XR users before a blockage happens.</p>
+<p>Future wireless systems will be extraordinarily complex, and we believe AI should be designed into them from the ground up rather than bolted on afterward — an <em>AI-native</em> approach in which learning is a first-class part of how a system communicates, localizes, and senses. Much like robotics, wireless has to cope with data that is scarce, high-dimensional, and highly diverse, largely because the radio environment itself is so complex. Our work therefore starts by building <em>radio twins</em>: physics-grounded, learnable simulations of the wireless environment that can generate large amounts of synthetic data on demand. On top of this foundation, we design AI-native networks that can be trained from synthetic data, real-world measurements, or both — for example, predicting mmWave beams for XR users before a blockage happens.</p>
 
 <figure class="research-fig">
 <div class="fig-scroll"><svg viewBox="0 0 900 345" xmlns="http://www.w3.org/2000/svg" fill="#1c2025" role="img" aria-labelledby="ai-title">
@@ -238,23 +232,26 @@
 <figcaption>The AI-native loop. LLM agents turn an intent into a radio twin and a runnable simulation, then learn from what they observe. The twin generates synthetic data for AI-native networks and sensing, and real measurements flow back to keep it calibrated.</figcaption>
 </figure>
 
-<p>Most recently, we have put <em>LLM agents</em> into this loop. Setting up a valid wireless experiment means keeping scene geometry, radio materials, device placement, channel assumptions, and PHY settings consistent with one another, which normally takes an expert days. Our agents take a natural-language request, build the radio twin, run the simulation, and check the result for physical plausibility. Each failure is turned into a reusable skill, so the agents improve with every experiment. Because the radio twin is interactive, an agent can act within it, observe how the radio world responds, and improve from that feedback — closing the loop between simulation and reality. We are now applying the same self-evolving agent loop beyond wireless, to agents that build and refine pipelines for interpreting IoT sensing data in health and daily life.</p>
+<p>Most recently, we have put <em>LLM agents</em> into this loop. Setting up a valid wireless experiment means keeping scene geometry, radio materials, device placement, channel assumptions, and PHY settings consistent with one another, which normally takes an expert days. Our agents take a natural-language request, build the radio twin, run the simulation, and check the result for physical plausibility. Each failure is turned into a reusable skill, so the agents improve with every experiment. Because the radio twin is interactive, an agent can act within it, observe how the radio world responds, and improve from that feedback — closing the loop between simulation and reality.</p>
+
+<p>Learning also reaches into the core functions of a radio. We use generative models to discover waveforms directly from bits, so that the transmitter and receiver learn how to communicate over the channel they face instead of relying on a hand-designed modulation. We also use language-model-style reasoning to understand and improve indoor localization, deep learning to track devices across protocols, neural machine translation to bridge technologies that speak different “languages,” and reinforcement learning to design antennas.</p>
 
 <div class="thrust-works">
   <p><strong>Representative work</strong></p>
 
   <ul>
-    <li><em>Agentic network experimentation</em> — <a href="https://pervasive-intelligence-lab.github.io/agentic-sionna/">AutoNetSim</a> (ICNP’26)</li>
-    <li><em>Neural RF ray tracing</em> — <a href="https://xpengzhao.github.io/NeRF2/">NeRF2</a> (MobiCom’23), <a href="https://pervasive-intelligence-lab.github.io/radiosight/">RadioSight</a> (MobiCom’26), RadioTwin (DySPAN’25), RIS-NeRF2 (INFOCOM’25 / TMC’26)</li>
-    <li><em>RL for antenna design</em> — ColiCode (MobiCom’21)</li>
+    <li><em>Agentic networks</em> — <a href="https://pervasive-intelligence-lab.github.io/agentic-sionna/">AutoNetSim</a> (ICNP’26)</li>
+    <li><em>Radio twins and neural RF fields</em> — <a href="https://xpengzhao.github.io/NeRF2/">NeRF2</a> (MobiCom’23), <a href="https://pervasive-intelligence-lab.github.io/radiosight/">RadioSight</a> (MobiCom’26), RadioTwin (DySPAN’25), RIS-NeRF2 (INFOCOM’25 / TMC’26)</li>
+    <li><em>AI for localization</em> — LocGPT (MobiSys’24), <a href="https://www.youtube.com/watch?v=-zrk6UHad0w">iArk</a> (MobiSys’20)</li>
+    <li><em>AI for communication</em> — <a href="https://arxiv.org/abs/2611.29885">G-Wave</a> (waveform discovery, arXiv’26), XiTuXi (SenSys’23), Transfer Beamforming (INFOCOM’23), ColiCode (MobiCom’21)</li>
   </ul>
 </div>
 
-<h2 id="intelligent-sensing-systems">Intelligent Sensing Systems</h2>
+<h2 id="wireless-for-ai">Wireless for AI</h2>
 
 <figure class="research-fig">
 <div class="fig-scroll"><svg viewBox="0 0 880 300" xmlns="http://www.w3.org/2000/svg" fill="#1c2025" role="img" aria-labelledby="se-title">
-  <title id="se-title">Sensing pipeline: everyday radio, acoustic, vibration, and vision signals from commodity devices feed physics-aware learning, which infers where people are, how they move, what happens, and what is around them.</title>
+  <title id="se-title">Wireless for AI: everyday radio, acoustic, vibration, and vision signals from commodity devices feed physics-aware learning, with part of the computation done directly in the RF and optical domain, giving AI an understanding of where people are, how they move, what happens, and what is around them.</title>
   <defs>
     <marker id="se-ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a94a3" /></marker>
   </defs>
@@ -303,6 +300,11 @@
   <!-- ===== model ===== -->
   <text x="440" y="56" text-anchor="middle" class="rf-t">runs on commodity hardware</text>
   <rect x="330" y="70" width="220" height="160" rx="14" fill="#1d4f8f" />
+  <!-- in-sensor compute -->
+  <line x1="440" y1="232" x2="440" y2="246" stroke="#2f7d5b" stroke-width="1.5" stroke-dasharray="3 3" />
+  <rect x="330" y="246" width="220" height="44" rx="10" fill="#e6f3ec" stroke="#2f7d5b" />
+  <text x="440" y="265" text-anchor="middle" font-size="13" font-weight="700" style="fill:#2f7d5b">In-sensor compute</text>
+  <text x="440" y="281" text-anchor="middle" class="rf-m">neural networks in RF &amp; optical hardware</text>
   <text x="440" y="99" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Physics-aware learning</text>
   <g stroke="#fff" stroke-opacity="0.35" stroke-width="1">
     <path d="M385,135 L440,125 M385,135 L440,148 M385,135 L440,171 M385,135 L440,194 M385,160 L440,125 M385,160 L440,148 M385,160 L440,171 M385,160 L440,194 M385,185 L440,125 M385,185 L440,148 M385,185 L440,171 M385,185 L440,194" />
@@ -326,7 +328,7 @@
   <!-- ===== outputs ===== -->
   <rect x="620" y="10" width="250" height="280" rx="12" fill="#f6f8fb" stroke="#e3e6ea" />
   <text x="745" y="36" text-anchor="middle" class="rf-h">Understanding</text>
-  <text x="745" y="54" text-anchor="middle" class="rf-t">of people &amp; environments</text>
+  <text x="745" y="54" text-anchor="middle" class="rf-t">for agents, robots &amp; health</text>
   <g fill="#eaf1fa" stroke="#1d4f8f" stroke-width="1.3">
     <circle cx="644" cy="88" r="18" /><circle cx="644" cy="142" r="18" /><circle cx="644" cy="196" r="18" /><circle cx="644" cy="250" r="18" />
   </g>
@@ -351,23 +353,26 @@
   <text x="672" y="263" class="rf-m">letting radios “see”</text>
 </svg>
 </div>
-<figcaption>Ordinary signals from commodity devices, combined with physics-aware learning, reveal where people are, how they move, what is happening, and what is around them.</figcaption>
+<figcaption>Ordinary signals from commodity devices, combined with physics-aware learning and computation inside the hardware itself, tell AI where people are, how they move, what is happening, and what is around them.</figcaption>
 </figure>
 
-<p>The same physical signals that carry data also carry rich information about the world they travel through. We build sensing systems that turn ordinary signals — radio, acoustic, and vibration — into an understanding of people, their activities, and their surroundings. This includes localizing devices and people indoors, fusing radio with vision so that radios can effectively “see,” sensing fine-grained motion and gestures using the microphones and speakers already in everyday devices, and reading subtle vibrations that reveal what is happening around a sensor. The aim is perception that runs on commodity hardware, without instrumenting the environment.</p>
+<p>For AI to act in the physical world, it needs to perceive that world — and the signals that already surround us carry far more information than they were designed for. We build systems that turn ordinary radio, acoustic, and vibration signals into senses for AI: fusing radio with vision so that radios can effectively “see,” sensing fine-grained motion and gestures with the microphones and speakers already in everyday devices, guiding robots with embedded acoustic signals, and reading subtle vibrations that reveal what is happening around a sensor. We are also building agents that interpret IoT sensing data to support health and daily life.</p>
+
+<p>Wireless hardware can do more than collect data for AI; it can compute for it. We build <em>physical neural networks</em> that run inference directly in the radio-frequency and optical domains, so that sensing and learning happen in the same place, at a fraction of the energy of digital processing.</p>
+
+<p>At the scale of the network, wireless is becoming AI infrastructure in its own right. In the <em>AI-RAN</em> vision, the accelerated computing that runs the radio access network can also host AI workloads at the edge (<em>AI-on-RAN</em>), turning cell sites into distributed inference nodes close to users and sensors. We are exploring how to co-design radio and AI on this shared infrastructure, so that one network can communicate, sense, and compute for AI at the same time.</p>
 
 <div class="thrust-works">
   <p><strong>Representative work</strong></p>
 
   <ul>
-    <li><em>AI for indoor localization</em> — LocGPT (MobiSys’24), <a href="https://www.youtube.com/watch?v=-zrk6UHad0w">iArk</a> (MobiSys’20)</li>
-    <li><em>RF and vision</em> — RFCamera (SECON’20)</li>
-    <li><em>Acoustic sensing</em> — <a href="https://leekyfeeder.github.io/results/">Earbuds Gesture</a> (SenSys’25), Ultrasound Localization (MobiCom’19), Acoustic Metasurface (RAL’25)</li>
+    <li><em>Wireless sensing for physical AI</em> — RFCamera (SECON’20), <a href="https://leekyfeeder.github.io/results/">LeakyFeeder</a> (SenSys’25), <a href="https://anplus.github.io/metasonic/">MetaSonic</a> (RAL’25), Ultrasound Localization (MobiCom’19)</li>
     <li><em>Vibration sensing</em> — mmWave (TMC’24), RFID (INFOCOM’19)</li>
+    <li><em>In-sensor computing</em> — RF Neural Networks (MobiHoc’24), Binary Optical ML (MobiCom’24)</li>
   </ul>
 </div>
 
-<h2 id="ubiquitous-iot-network">Ubiquitous IoT Network</h2>
+<h2 id="pervasive-low-power-iot">Pervasive Low-Power IoT</h2>
 
 <figure class="research-fig">
 <div class="fig-scroll"><svg viewBox="0 0 880 300" xmlns="http://www.w3.org/2000/svg" fill="#1c2025" role="img" aria-labelledby="iot-title">
@@ -452,92 +457,18 @@
 <figcaption>Three ways we stretch off-the-shelf low-power devices: reading many tags at once, reaching into concrete, water, and the body, and letting different technologies talk directly.</figcaption>
 </figure>
 
-<p>Billions of devices are already deployed around us — RFID tags, NFC chips, backscatter radios — yet each was designed for a single narrow task. We stretch these off-the-shelf, ultra-low-power devices far beyond their original specifications, turning them into a connectivity fabric that reaches places conventional networks cannot. This work makes RFID systems faster and more scalable, pushes communication into challenging media such as concrete, water, and the human body, and lets heterogeneous technologies that were never meant to interoperate — WiFi, RFID, NFC, AM radio, and cameras — talk directly to one another. The goal is ubiquitous, near-zero-power connectivity woven invisibly into the physical world.</p>
+<p>Billions of devices are already deployed around us — RFID tags, NFC chips, backscatter radios — yet each was designed for a single narrow task. We stretch these off-the-shelf, ultra-low-power devices far beyond their original specifications, turning them into a connectivity fabric that reaches places conventional networks cannot. This work makes RFID systems faster and more scalable, pushes communication into challenging media such as concrete, water, and the human body, and lets heterogeneous technologies that were never meant to interoperate — WiFi, RFID, NFC, AM radio, and smartphones — talk directly to one another.</p>
+
+<p>Deploying devices everywhere also means they must be trustworthy everywhere. We identify devices by the physical-layer fingerprints they cannot fake, expose side channels through which ordinary hardware can be coerced into leaking or accepting signals, and use metasurfaces to protect people’s privacy against wireless sensing — all without new hardware. The goal is ubiquitous, near-zero-power, trustworthy connectivity woven invisibly into the physical world.</p>
 
 <div class="thrust-works">
   <p><strong>Representative work</strong></p>
 
   <ul>
-    <li><em>Efficient RFID</em> — Spatial-Controlled RFID (NSDI’24), Hash Protocol (MobiCom’17, INFOCOM’19)</li>
+    <li><em>Efficient RFID</em> — RFID+ (NSDI’24), Hash Protocol (MobiCom’17, INFOCOM’19)</li>
     <li><em>IoT in challenging media</em> — Air–Water (MobiCom’24), <a href="https://anplus.github.io/In-concrete-Backscatter/">In-Concrete</a> (SIGCOMM’22), In-Vivo (INFOCOM’21)</li>
-    <li><em>Cross-technology communication</em> — WiFi–RFID (MobiCom’18), RFID–AM Radio (MobiCom’21), NFC–Camera (MobiCom’23)</li>
-  </ul>
-</div>
-
-<h2 id="iot-security">IoT Security</h2>
-
-<figure class="research-fig">
-<div class="fig-scroll"><svg viewBox="0 0 880 300" xmlns="http://www.w3.org/2000/svg" fill="#1c2025" role="img" aria-labelledby="sec-title">
-  <title id="sec-title">IoT security: attackers inject forged signals into a device and eavesdrop on its leakage through physical channels; defenses identify devices by hardware fingerprints and block leakage with metasurfaces, treating the physical layer as a security boundary.</title>
-  <defs>
-    <marker id="sec-ah-w" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0642b" /></marker>
-    <marker id="sec-ah-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f7d5b" /></marker>
-    <pattern id="sec-meta" width="10" height="10" patternUnits="userSpaceOnUse">
-      <rect width="10" height="10" fill="#d9eee2" /><rect width="5" height="5" fill="#2f7d5b" /><rect x="5" y="5" width="5" height="5" fill="#2f7d5b" />
-    </pattern>
-  </defs>
-
-  <!-- ===== offense ===== -->
-  <rect x="10" y="10" width="270" height="280" rx="12" fill="#fdf1ee" stroke="#efc4b8" />
-  <text x="145" y="36" text-anchor="middle" class="rf-h" style="fill:#a8442c">Offense</text>
-  <text x="145" y="54" text-anchor="middle" class="rf-t">find physical-layer threats first</text>
-  <circle cx="62" cy="150" r="26" fill="#c0642b" />
-  <line x1="62" y1="164" x2="62" y2="146" stroke="#fff" stroke-width="2.2" />
-  <path d="M55,142 a10,10 0 0 1 14,0 M50,137 a17,17 0 0 1 24,0" fill="none" stroke="#fff" stroke-width="1.8" />
-  <text x="62" y="194" text-anchor="middle" class="rf-b">attacker</text>
-  <line x1="92" y1="132" x2="414" y2="132" stroke="#c0642b" stroke-width="2" marker-end="url(#sec-ah-w)" />
-  <text x="180" y="124" text-anchor="middle" font-size="12" font-weight="700" style="fill:#a8442c">inject forged signals</text>
-  <line x1="414" y1="168" x2="92" y2="168" stroke="#c0642b" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#sec-ah-w)" />
-  <text x="180" y="186" text-anchor="middle" font-size="12" font-weight="700" style="fill:#a8442c">eavesdrop on leakage</text>
-  <text x="145" y="236" text-anchor="middle" class="rf-m">magnetic audio injection · S&amp;P'23</text>
-  <text x="145" y="254" text-anchor="middle" class="rf-m">RF audio eavesdropping · INFOCOM'24</text>
-
-  <!-- ===== device & boundary ===== -->
-  <circle cx="440" cy="150" r="95" fill="#f4f7fb" fill-opacity="0.6" stroke="#1d4f8f" stroke-width="1.5" stroke-dasharray="6 4" />
-  <rect x="420" y="118" width="40" height="64" rx="7" fill="#1c2025" />
-  <rect x="424" y="126" width="32" height="44" rx="3" fill="#5b6470" />
-  <circle cx="440" cy="176" r="2" fill="#8a94a3" />
-  <text x="440" y="202" text-anchor="middle" class="rf-m">IoT device</text>
-  <text x="440" y="268" text-anchor="middle" font-size="11.5" font-weight="600" style="fill:#1d4f8f">physical layer as a security boundary</text>
-  <!-- leakage blocked by metasurface -->
-  <path d="M468,160 a14,14 0 0 1 0,22 M478,153 a24,24 0 0 1 0,36 M488,146 a34,34 0 0 1 0,50" fill="none" stroke="#2f7d5b" stroke-width="1.6" stroke-opacity="0.75" />
-  <rect x="546" y="140" width="22" height="66" rx="2" fill="url(#sec-meta)" stroke="#2f7d5b" />
-  <text x="557" y="224" text-anchor="middle" font-size="11" font-weight="700" style="fill:#2f7d5b">metasurface</text>
-
-  <!-- ===== defense ===== -->
-  <line x1="464" y1="106" x2="600" y2="106" stroke="#2f7d5b" stroke-width="2" />
-  <text x="528" y="98" text-anchor="middle" font-size="12" font-weight="700" style="fill:#2f7d5b">identify by hardware</text>
-  <rect x="600" y="10" width="270" height="280" rx="12" fill="#eef7f1" stroke="#c3e0cf" />
-  <line x1="600" y1="106" x2="700" y2="106" stroke="#2f7d5b" stroke-width="2" marker-end="url(#sec-ah-g)" />
-  <text x="735" y="36" text-anchor="middle" class="rf-h" style="fill:#2f7d5b">Defense</text>
-  <text x="735" y="54" text-anchor="middle" class="rf-t">protection on commodity hardware</text>
-  <!-- fingerprint -->
-  <g fill="none" stroke="#2f7d5b" stroke-width="1.8" stroke-linecap="round">
-    <path d="M722,118 a13,13 0 0 1 26,0 v6" />
-    <path d="M716,120 a19,19 0 0 1 38,0 v4" />
-    <path d="M729,128 v-10 a6,6 0 0 1 12,0 v14" />
-    <path d="M735,118 v18" />
-    <path d="M714,92 a24,24 0 0 1 42,0" />
-  </g>
-  <text x="735" y="166" text-anchor="middle" class="rf-b">Hardware fingerprinting</text>
-  <text x="735" y="183" text-anchor="middle" class="rf-m">RF-DNA (MobiCom'22) · NFC (INFOCOM'23)</text>
-  <rect x="724" y="200" width="22" height="22" rx="2" fill="url(#sec-meta)" stroke="#2f7d5b" />
-  <text x="735" y="242" text-anchor="middle" class="rf-b">Metasurface shields</text>
-  <text x="735" y="259" text-anchor="middle" class="rf-m">MetaRFence (INFOCOM'25 · TMC'26)</text>
-</svg>
-</div>
-<figcaption>We look for physical-layer attacks before adversaries do (left), and build defenses that run on commodity hardware (right).</figcaption>
-</figure>
-
-<p>Every new sensing or communication capability is also a new attack surface. We study physical-layer threats in wireless and sensing systems before adversaries do, and turn that understanding into practical defenses that run on commodity hardware. On the offensive side, we reveal how ordinary devices can be coerced into leaking information or accepting forged signals through unintended physical channels. On the defensive side, we build physical-layer fingerprinting and metasurface-based protection that authenticate devices and shield users’ privacy without requiring new hardware. Treating the physical layer as a first-class security boundary, this work aims to make pervasive wireless and IoT systems trustworthy by design.</p>
-
-<div class="thrust-works">
-  <p><strong>Representative work</strong></p>
-
-  <ul>
-    <li><em>Metasurface protection</em> — MetaRFence (INFOCOM’25, TMC’26)</li>
-    <li><em>Side-channel attacks</em> — <a href="https://anplus.github.io/magsound/">Audio Injection</a> (S&amp;P’23), <a href="https://genglinwang.github.io/RFRA4audio/">Eavesdropping</a> (INFOCOM’24)</li>
-    <li><em>Hardware fingerprinting</em> — RF-DNA (MobiCom’22), NFC Fingerprinting (INFOCOM’23)</li>
+    <li><em>Cross-technology communication</em> — WiFi–RFID (MobiCom’18), RFID–AM Radio (ToN’22), <a href="https://donghui-dai.github.io/magcode/">NFC–Smartphone</a> (MobiCom’23)</li>
+    <li><em>Trustworthy deployment</em> — RF-DNA (MobiCom’22), NFChain (INFOCOM’23), <a href="https://anplus.github.io/magsound/">Audio Injection</a> (S&amp;P’23), <a href="https://genglinwang.github.io/RFRA4audio/">RF-Parrot</a> (INFOCOM’24), MetaRFence (INFOCOM’25 / TMC’26)</li>
   </ul>
 </div>
 
