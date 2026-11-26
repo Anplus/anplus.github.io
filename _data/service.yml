@@ -11,8 +11,10 @@ conference:
   - year: 2027
     items:
       - "TPC Member, IEEE INFOCOM"
+      - "TPC Member, ACM HotMobile"
   - year: 2026
     items:
+      - "Session Chair, IEEE ICNP"
       - "Track Chair, IEEE MSN"
       - "TPC Memeber, WAIC Academic"
       - "TPC Member, IEEE MASS"

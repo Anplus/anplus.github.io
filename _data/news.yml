@@ -7,6 +7,9 @@
 # `text` supports Markdown (bold, links).
 # =============================================================================
 
+- date: "Nov 2026"
+  text: "Our paper **Multi-Scale Structural Supervision for Time-Series Forecasting** was accepted to **TMLR**. Congratulations to Yunfan!"
+
 - date: "Aug 2028"
   text: "Our project, [**VINES Track 2: SCOPE-XR — Seeing the Channel: Optimizing Perception-aware Environments for XR**](https://www.nsf.gov/awardsearch/show-award?AWD_ID=2554332), has been awarded by the **National Science Foundation (NSF)**! UGA leads the $5.1M effort in collaboration with UT Austin, Virginia Tech, UW–Madison, and Ericsson Inc."
 

@@ -14,6 +14,12 @@
 # =============================================================================
 
 # ---- 2026 -------------------------------------------------------------------
+- title: "Multi-Scale Structural Supervision for Time-Series Forecasting"
+  authors: "Yunfan Leng, Haijian Sun, Zhenlin An"
+  venue: "TMLR"
+  where: "Transactions on Machine Learning Research"
+  year: 2026
+
 - title: "AutoNetSim: Intent-Driven Wireless Network Experimentation with Self-Evolving Agents"
   authors: "Runnan Si, John Song, Haijian Sun, Zhenlin An"
   venue: "ICNP"
