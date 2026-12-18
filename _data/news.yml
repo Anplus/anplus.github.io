@@ -7,6 +7,9 @@
 # `text` supports Markdown (bold, links).
 # =============================================================================
 
+- date: "Dec 2026"
+  text: "Two of our papers were accepted! **Reading the Sky to Forecast the Ground** will appear at **ACM MobiCom 2027** and **How Can LLM Agents Become Wireless Communication Algorithm Engineers?** at **ICLR 2027**."
+
 - date: "Nov 2026"
   text: "Our paper **Multi-Scale Structural Supervision for Time-Series Forecasting** was accepted to **TMLR**. Congratulations to Yunfan!"
 

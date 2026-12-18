@@ -13,6 +13,19 @@
 # Your name is bolded + underlined automatically; * is rendered as-is.
 # =============================================================================
 
+# ---- 2027 -------------------------------------------------------------------
+- title: "Reading the Sky to Forecast the Ground: Physics-Informed Link-State Forecasting for LEO Networks at Any Location"
+  authors: "Yunxiang Chi, Zhenlin An, Longfei Shangguan, Kyle Jamieson"
+  venue: "MobiCom"
+  where: "Proceedings of ACM MobiCom"
+  year: 2027
+
+- title: "How Can LLM Agents Become Wireless Communication Algorithm Engineers?"
+  authors: "Yunfan Leng, Zheng Shi, Hanwen Zhang, Haijian Sun, Zhenlin An"
+  venue: "ICLR"
+  where: "International Conference on Learning Representations (ICLR)"
+  year: 2027
+
 # ---- 2026 -------------------------------------------------------------------
 - title: "Multi-Scale Structural Supervision for Time-Series Forecasting"
   authors: "Yunfan Leng, Haijian Sun, Zhenlin An"
