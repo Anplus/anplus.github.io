@@ -14,20 +14,7 @@
 # Your name is bolded + underlined automatically; * is rendered as-is.
 # =============================================================================
 
-# ---- 2027 -------------------------------------------------------------------
-- title: "Reading the Sky to Forecast the Ground: Physics-Informed Link-State Forecasting for LEO Networks at Any Location"
-  authors: "Yunxiang Chi, Zhenlin An, Longfei Shangguan, Kyle Jamieson"
-  venue: "MobiCom"
-  where: "Proceedings of ACM MobiCom"
-  year: 2027
-
-- title: "How Can LLM Agents Become Wireless Communication Algorithm Engineers?"
-  authors: "Yunfan Leng, Zheng Shi, Hanwen Zhang, Haijian Sun, Zhenlin An"
-  venue: "ICLR"
-  where: "International Conference on Learning Representations (ICLR)"
-  year: 2027
-
-# ---- 2026 -------------------------------------------------------------------
+# ---- arXiv Preprints -------------------------------------------------------
 - title: "HumaRadar: A High-Fidelity Differentiable Millimeter-Wave Radar Simulator for Human Sensing"
   authors: "Runnan Si, Raied Caromi, Samuel Berweger, Jelena Senic, Camillo Gentile, Longfei Shangguan, Kyle Jamieson, Zhenlin An"
   venue: "arXiv"
@@ -60,6 +47,20 @@
   link: "https://arxiv.org/abs/2611.33760"
   link_label: "arXiv:2611.33760"
 
+# ---- 2027 -------------------------------------------------------------------
+- title: "Reading the Sky to Forecast the Ground: Physics-Informed Link-State Forecasting for LEO Networks at Any Location"
+  authors: "Yunxiang Chi, Zhenlin An, Longfei Shangguan, Kyle Jamieson"
+  venue: "MobiCom"
+  where: "Proceedings of ACM MobiCom"
+  year: 2027
+
+- title: "How Can LLM Agents Become Wireless Communication Algorithm Engineers?"
+  authors: "Yunfan Leng, Zheng Shi, Hanwen Zhang, Haijian Sun, Zhenlin An"
+  venue: "ICLR"
+  where: "International Conference on Learning Representations (ICLR)"
+  year: 2027
+
+# ---- 2026 -------------------------------------------------------------------
 - title: "RadioLens: Seeing and Interacting with the Invisible Radio Environments"
   authors: "Ethan Zhu, Jiaying Du, Lihao Zhang, Paul Kudyba, Zhenlin An, Haijian Sun"
   venue: "GetMobile"

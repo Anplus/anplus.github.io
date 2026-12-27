@@ -1,0 +1,13 @@
+<div class="pub-year">{{ include.heading }}</div>
+{% for p in include.papers %}
+<div class="pub-item">
+  <div class="pub-venue">{{ p.venue }}</div>
+  <div>
+    <div class="pub-title">{{ p.title }}</div>
+    <div class="pub-authors">{{ p.authors | replace: "Zhenlin An", '<span class="me">Zhenlin An</span>' }}</div>
+    <div class="pub-where">{{ p.where }}, {{ p.year }}</div>
+    {% if p.link %}<div class="pub-links"><a href="{{ p.link }}">{{ p.link_label | default: "Project Page" }}</a></div>{% endif %}
+    {% if p.award %}<div class="pub-award">&#127942; {{ p.award }}</div>{% endif %}
+  </div>
+</div>
+{% endfor %}
