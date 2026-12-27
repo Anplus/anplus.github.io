@@ -1,6 +1,6 @@
 <svg viewBox="0 0 880 268" xmlns="http://www.w3.org/2000/svg" fill="#1c2025" role="img" aria-labelledby="sg-title sg-desc">
-  <title id="sg-title">Efficient vision, radio visualization, and GUI agents on smart glasses</title>
-  <desc id="sg-desc">A camera on the bridge captures color images on demand. One lens shows a Wi-Fi coverage map over a room. The other highlights a button on a phone seen at an angle.</desc>
+  <title id="sg-title">Efficient vision, radio visualization, predictive beamforming, and GUI agents on smart glasses</title>
+  <desc id="sg-desc">A camera on the bridge captures color images on demand. The left lens shows a coverage map and a signal reflecting off a wall to reach the wearer when a pedestrian blocks the direct path. The right lens highlights a button on a phone.</desc>
   <defs>
     <path id="sg-lens" d="M100 87 Q104 72 133 70 Q268 58 376 79 Q407 85 400 112 L383 174 Q372 209 327 212 Q248 218 168 209 Q124 204 115 166 Z"/>
     <clipPath id="sg-room"><use href="#sg-lens"/></clipPath>
@@ -44,6 +44,22 @@
       <path d="M182 99 Q196 86 211 99 M187 105 Q196 96 206 105 M193 110 Q196 107 200 110"/>
     </g>
     <circle cx="196" cy="115" r="1.7" fill="#1d4f8f"/>
+
+    <!-- RadioSight: the direct path crosses a pedestrian, the alternative reflects off the wall. -->
+    <path d="M210 123 L333 182" stroke="#5a5266" stroke-width="2.5" stroke-dasharray="5 4"/>
+    <g fill="none" stroke-linejoin="round">
+      <path d="M210 123 L360 113 L333 182" stroke="white" stroke-width="6"/>
+      <path d="M210 123 L360 113 L333 182" stroke="#6442a5" stroke-width="3"/>
+    </g>
+    <g fill="#6442a5" stroke="white" stroke-width="2">
+      <circle cx="360" cy="113" r="4.5"/>
+      <circle cx="333" cy="182" r="5.5"/>
+    </g>
+    <circle cx="272" cy="133" r="5.5" fill="#253a57"/>
+    <g stroke="#253a57" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M271 144 L269 156" stroke-width="10"/>
+      <path d="M259 154 L263 145 L271 143 L278 151 L284 150 M269 156 L278 164 L282 177 M269 156 L264 170 L255 175" stroke-width="5"/>
+    </g>
   </g>
 
   <!-- GlassGround: a target on a phone viewed through the camera -->
@@ -74,7 +90,7 @@
   <g text-anchor="middle">
     <text x="440" y="31" class="rf-h">EventBridgeVLM</text>
     <text x="440" y="48" class="rf-t">Scene changes trigger color frames</text>
-    <text x="250" y="242" class="rf-h">RadioLens</text>
+    <text x="250" y="242" class="rf-h">RadioLens &amp; RadioSight</text>
     <text x="630" y="242" class="rf-h">GlassGround</text>
   </g>
 </svg>

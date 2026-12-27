@@ -9,7 +9,7 @@ Our group builds and tests wireless networking and mobile computing systems on b
 
 <figure class="research-fig">
 <div class="fig-scroll">{% include research/overview.svg %}</div>
-<figcaption>AI helps us model wireless networks, and signals from connected devices help AI sense the physical world. Smart glasses bring that information into the wearer's field of view.</figcaption>
+<figcaption>AI helps us model wireless networks, and wireless signals help AI sense the physical world. Smart glasses can show us where coverage is strong and use what they see to keep us connected.</figcaption>
 </figure>
 
 ## AI for Wireless
@@ -63,12 +63,14 @@ At the scale of the network, wireless is becoming AI infrastructure in its own r
 
 <figure class="research-fig glasses-fig">
 {% include research/smart-glasses.svg %}
-<figcaption>RadioLens overlays Wi-Fi coverage on a room. GlassGround tests whether an agent can find a button from the wearer's point of view.</figcaption>
+<figcaption>On the left, RadioLens maps signal strength in color. The solid line shows a reflected path that RadioSight can use when someone blocks the direct path. On the right, GlassGround tests whether an agent can locate a button on a phone.</figcaption>
 </figure>
 
 **Efficient AI on glasses.** Capturing and processing video continuously drains a small battery. EventBridgeVLM uses a low-power event camera to track changes in the scene and trigger a color image only when needed. The changes between images also tell the vision-language model what moved.
 
 **Making radio signals visible.** With RadioLens, you can see wireless coverage overlaid on the room around you. As you walk through the room, you can spot where the signal weakens and see how those areas line up with walls and furniture.
+
+**Environment-aware communication.** RadioSight uses cameras and head tracking on smart glasses to follow the wearer and nearby people. An edge server aligns these observations with radio measurements in a *radio twin* of the room. If someone is about to block the direct 28 GHz signal, the twin predicts which reflected path can carry it. The network can then switch beams before the connection weakens.
 
 **AI agents on glasses.** A graphical user interface (GUI) agent looking through glasses often sees a phone screen at an angle or through glare. GlassGround pairs these camera views with screenshots of the same tasks. We use those pairs to measure and improve how accurately an agent can locate the button or icon you need. Our broader goal is to build agents that can guide you through tasks across devices and in the physical world.
 
@@ -77,6 +79,7 @@ At the scale of the network, wireless is becoming AI infrastructure in its own r
 
 - *Low-power vision* — [EventBridgeVLM](https://arxiv.org/abs/2612.03156) (arXiv preprint, 2026)
 - *Radio visualization* — [RadioLens](https://dl.acm.org/doi/abs/10.1145/3860945.3860948) (ACM GetMobile, 2026)
+- *Environment-aware mmWave communication* — [RadioSight](https://pervasive-intelligence-lab.github.io/radiosight/) (ACM MobiCom, 2026)
 - *GUI grounding* — [GlassGround](https://arxiv.org/abs/2611.33760) (arXiv preprint, 2026)
 </div>
 

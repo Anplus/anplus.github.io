@@ -116,7 +116,7 @@
 
 - section: "Smart Glasses for Embodied and Spatial AI"
   url: "/research/#smart-glasses"
-  lead: "We study how smart glasses can give AI assistants the wearer's view of the world and put guidance directly in their line of sight."
+  lead: "We use the view from smart glasses to help AI assistants guide the wearer and wireless networks anticipate signal blockages."
   groups:
     - label: "Efficient AI"
       works:
@@ -128,6 +128,11 @@
         - name: "RadioLens"
           venue: "GetMobile'26"
           url: "https://dl.acm.org/doi/abs/10.1145/3860945.3860948"
+    - label: "Environment-Aware Communication"
+      works:
+        - name: "RadioSight"
+          venue: "MobiCom'26"
+          url: "https://pervasive-intelligence-lab.github.io/radiosight/"
     - label: "GUI Agents"
       works:
         - name: "GlassGround"

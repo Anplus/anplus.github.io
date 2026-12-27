@@ -14,16 +14,18 @@
     <text x="94" y="27" class="rf-h">Smart Glasses</text>
     <text x="94" y="47" class="rf-t">AI assistants that see what you see</text>
     <g font-size="12" font-weight="600" fill="#60448b" text-anchor="middle">
-      <rect x="429" y="20" width="126" height="24" rx="12" fill="#fff" stroke="#bfaddd"/>
-      <text x="492" y="36">Efficient vision</text>
-      <rect x="565" y="20" width="154" height="24" rx="12" fill="#fff" stroke="#bfaddd"/>
-      <text x="642" y="36">Radio visualization</text>
-      <rect x="729" y="20" width="116" height="24" rx="12" fill="#fff" stroke="#bfaddd"/>
-      <text x="787" y="36">GUI agents</text>
+      <rect x="310" y="20" width="117" height="24" rx="12" fill="#fff" stroke="#bfaddd"/>
+      <text x="368.5" y="36">Efficient vision</text>
+      <rect x="435" y="20" width="139" height="24" rx="12" fill="#fff" stroke="#bfaddd"/>
+      <text x="504.5" y="36">Radio visualization</text>
+      <rect x="582" y="20" width="163" height="24" rx="12" fill="#fff" stroke="#bfaddd"/>
+      <text x="663.5" y="36">Predictive beamforming</text>
+      <rect x="753" y="20" width="94" height="24" rx="12" fill="#fff" stroke="#bfaddd"/>
+      <text x="800" y="36">GUI agents</text>
     </g>
     <path d="M36,90 V68" fill="none" stroke="#8a94a3" stroke-width="1.5" marker-end="url(#ov-ah)"/>
     <path d="M526,90 V68" fill="none" stroke="#8a94a3" stroke-width="1.5" marker-end="url(#ov-ah)"/>
-    <text x="46" y="84" class="rf-m">radio maps</text>
+    <text x="46" y="84" class="rf-m">radio maps and beam predictions</text>
     <text x="536" y="84" class="rf-m">sensing and edge computing</text>
   </g>
   <!-- AI for Wireless -->
