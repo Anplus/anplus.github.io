@@ -7,8 +7,9 @@
 #   venue: "MobiCom"            # short badge shown on the left
 #   where: "Proceedings of ACM MobiCom"                 # full venue string
 #   year: 2026
+#   paper_url: "https://..."    # title destination, e.g. publisher or arXiv abstract
 #   award: "Best Paper Award"   # optional, delete if none
-#   link: "https://..."         # optional project/PDF page, delete if none
+#   link: "https://..."         # optional separate project page, delete if none
 #   link_label: "Paper"         # optional, defaults to Project Page
 #
 # Your name is bolded + underlined automatically; * is rendered as-is.
@@ -20,32 +21,28 @@
   venue: "arXiv"
   where: "arXiv preprint"
   year: 2026
-  link: "https://arxiv.org/abs/2612.15604"
-  link_label: "arXiv:2612.15604"
+  paper_url: "https://arxiv.org/abs/2612.15604"
 
 - title: "Benchmarking Radio-Frequency Rendering with Large-Scale Multi-Band Real-World Measurements"
   authors: "Jiaying Du, Lihao Zhang, Runnan Si, Siraphop Saisa-ard, Anuraag Bodi, Camillo Gentile, Nada Golmie, Haijian Sun, Zhenlin An"
   venue: "arXiv"
   where: "arXiv preprint"
   year: 2026
-  link: "https://arxiv.org/abs/2612.08298"
-  link_label: "arXiv:2612.08298"
+  paper_url: "https://arxiv.org/abs/2612.08298"
 
 - title: "EventBridgeVLM: Always-On Events, On-Demand RGB for Efficient Video-Language Understanding"
   authors: "Hongbo Lan, Junbo Li, Jiaying Du, Zhenlin An, Minghan Li, Longfei Shangguan"
   venue: "arXiv"
   where: "arXiv preprint"
   year: 2026
-  link: "https://arxiv.org/abs/2612.03156"
-  link_label: "arXiv:2612.03156"
+  paper_url: "https://arxiv.org/abs/2612.03156"
 
 - title: "GlassGround: GUI Grounding Beyond Native Screenshots with Egocentric Wearable Vision"
   authors: "Yun Wang, Siyue Sun, Jiaying Du, Xinyi Wei, Xiaoming Zhai, Zhenlin An, Ninghao Liu"
   venue: "arXiv"
   where: "arXiv preprint"
   year: 2026
-  link: "https://arxiv.org/abs/2611.33760"
-  link_label: "arXiv:2611.33760"
+  paper_url: "https://arxiv.org/abs/2611.33760"
 
 # ---- 2027 -------------------------------------------------------------------
 - title: "Reading the Sky to Forecast the Ground: Physics-Informed Link-State Forecasting for LEO Networks at Any Location"
@@ -53,12 +50,14 @@
   venue: "MobiCom"
   where: "Proceedings of ACM MobiCom"
   year: 2027
+  paper_url: "https://arxiv.org/abs/2609.26696"
 
 - title: "How Can LLM Agents Become Wireless Communication Algorithm Engineers?"
   authors: "Yunfan Leng, Zheng Shi, Hanwen Zhang, Haijian Sun, Zhenlin An"
   venue: "ICLR"
   where: "International Conference on Learning Representations (ICLR)"
   year: 2027
+  paper_url: "https://openreview.net/forum?id=aDHQ65QPxg"
 
 # ---- 2026 -------------------------------------------------------------------
 - title: "RadioLens: Seeing and Interacting with the Invisible Radio Environments"
@@ -66,20 +65,21 @@
   venue: "GetMobile"
   where: "ACM GetMobile: Mobile Computing and Communications"
   year: 2026
-  link: "https://dl.acm.org/doi/abs/10.1145/3860945.3860948"
-  link_label: "ACM Digital Library"
+  paper_url: "https://dl.acm.org/doi/abs/10.1145/3860945.3860948"
 
 - title: "Multi-Scale Structural Supervision for Time-Series Forecasting"
   authors: "Yunfan Leng, Haijian Sun, Zhenlin An"
   venue: "TMLR"
   where: "Transactions on Machine Learning Research"
   year: 2026
+  paper_url: "https://openreview.net/forum?id=zbV0nIOSIA"
 
 - title: "AutoNetSim: Intent-Driven Wireless Network Experimentation with Self-Evolving Agents"
   authors: "Runnan Si, John Song, Haijian Sun, Zhenlin An"
   venue: "ICNP"
   where: "Proceedings of IEEE ICNP"
   year: 2026
+  paper_url: "https://ieeexplore.ieee.org/document/11782954/"
   link: "https://pervasive-intelligence-lab.github.io/agentic-sionna/"
 
 - title: "Efficient Structure-Guided 3D Physical Property Reasoning"
@@ -87,6 +87,7 @@
   venue: "CVPR W."
   where: "CVPR Workshop on Open-World 3D Scene Understanding (OpenSUN3D)"
   year: 2026
+  paper_url: "https://openreview.net/forum?id=EM4rrNWp5E"
   link: "https://hl-demo.github.io/"
 
 - title: "Toward Scalable Reconfigurable Intelligent Surfaces Using Commercial RFIDs"
@@ -94,18 +95,21 @@
   venue: "IEEE TMC"
   where: "IEEE Transactions on Mobile Computing"
   year: 2026
+  paper_url: "https://ieeexplore.ieee.org/document/11435455/"
 
 - title: "MetaRFence: Protecting Human Motion Privacy Against RFID Sensing via Metasurface"
   authors: "Zheng Shi, Zhikai Ding, Yanni Yang, Zhenlin An, Runyu Pan, Yanling Bu, Guoming Zhang, Pengfei Hu, Jiannong Cao"
   venue: "IEEE TMC"
   where: "IEEE Transactions on Mobile Computing"
   year: 2026
+  paper_url: "https://ieeexplore.ieee.org/document/11328885/"
 
 - title: "RadioSight: Predictive mmWave XR Network Optimization from Dynamic Neural Radio Fields"
   authors: "Lihao Zhang, Paul Kudyba, Zhenlin An, Haijian Sun"
   venue: "MobiCom"
   where: "Proceedings of ACM MobiCom"
   year: 2026
+  paper_url: "https://dl.acm.org/doi/10.1145/3795866.3844465"
   link: "https://pervasive-intelligence-lab.github.io/radiosight/"
 
 # ---- 2025 -------------------------------------------------------------------
@@ -114,6 +118,7 @@
   venue: "SenSys"
   where: "Proceedings of ACM SenSys"
   year: 2025
+  paper_url: "https://dl.acm.org/doi/10.1145/3715014.3722054"
   award: "Best Paper Award Nominee"
   link: "https://leekyfeeder.github.io/results/"
 
@@ -122,12 +127,14 @@
   venue: "DySPAN"
   where: "IEEE DySPAN"
   year: 2025
+  paper_url: "https://ieeexplore.ieee.org/document/11115919/"
 
 - title: "MetaSonic: Advancing Robot Localization with Directional Embedded Acoustic Signals"
   authors: "Junling Wang, Zhenlin An, Yi Guo"
   venue: "IEEE RAL"
   where: "IEEE Robotics and Automation Letters"
   year: 2025
+  paper_url: "https://ieeexplore.ieee.org/document/10819639/"
   link: "https://anplus.github.io/metasonic/"
 
 - title: "Commercial RFIDs as Reconfigurable Intelligent Surfaces"
@@ -135,12 +142,14 @@
   venue: "INFOCOM"
   where: "IEEE INFOCOM"
   year: 2025
+  paper_url: "https://ieeexplore.ieee.org/document/11044470/"
 
 - title: "RFnoID: Protecting RFID Motion Privacy via Metasurface"
   authors: "Yanni Yang, Zheng Shi, Zhenlin An, Runyu Pan, Yanling Bu, Guoming Zhang, Pengfei Hu, Jiannong Cao"
   venue: "INFOCOM"
   where: "IEEE INFOCOM"
   year: 2025
+  paper_url: "https://ieeexplore.ieee.org/document/11044530/"
 
 # ---- 2024 -------------------------------------------------------------------
 - title: "Romeo: Fault Detection of Rotating Machinery via Fine-Grained mmWave Velocity Signature"
@@ -148,48 +157,56 @@
   venue: "IEEE TMC"
   where: "IEEE Transactions on Mobile Computing"
   year: 2024
+  paper_url: "https://ieeexplore.ieee.org/document/10684128/"
 
 - title: "In-Sensor Machine Learning: Radio Frequency Neural Networks for Wireless Sensing"
   authors: "Jingyu Tong, Zhenlin An, Xiaopeng Zhao, Sicong Liao, Lei Yang"
   venue: "MobiHoc"
   where: "Proceedings of ACM MobiHoc"
   year: 2024
+  paper_url: "https://dl.acm.org/doi/10.1145/3641512.3686393"
 
 - title: "Pushing the Boundaries of High-Precision AoA Estimation with Enhanced Phase Estimation Protocol"
   authors: "Xiaopeng Zhao, Guosheng Wang, Zhenlin An, Qingrui Pan, Qiongzheng Lin, Lei Yang"
   venue: "IEEE IoTJ"
   where: "IEEE Internet of Things Journal"
   year: 2024
+  paper_url: "https://ieeexplore.ieee.org/document/10531692/"
 
 - title: "Understanding Localization by a Tailored GPT"
   authors: "Xiaopeng Zhao, Guosheng Wang, Zhenlin An, Qingrui Pan, Lei Yang"
   venue: "MobiSys"
   where: "Proceedings of ACM MobiSys"
   year: 2024
+  paper_url: "https://dl.acm.org/doi/10.1145/3643832.3661869"
 
 - title: "RFID+: Spatially Controllable Identification of UHF RFIDs via Controlled Magnetic Fields"
   authors: "Donghui Dai, Zhenlin An, Zheng Gong, Qingrui Pan, Lei Yang"
   venue: "NSDI"
   where: "Proceedings of USENIX NSDI"
   year: 2024
+  paper_url: "https://www.usenix.org/conference/nsdi24/presentation/dai"
 
 - title: "Enabling Cross-Medium Wireless Networks with Miniature Mechanical Antennas"
   authors: "Zheng Gong, Zhenlin An, Donghui Dai, Jingyu Tong, Shuijie Long, Lei Yang"
   venue: "MobiCom"
   where: "Proceedings of ACM MobiCom"
   year: 2024
+  paper_url: "https://dl.acm.org/doi/10.1145/3636534.3649387"
 
 - title: "Binary Optical Machine Learning: Million-Scale Physical Neural Networks with Nano Neurons"
   authors: "Xueyuan Yang, Zhenlin An, Qingrui Pan, Lei Yang, Dangyuan Lei, Yulong Fan"
   venue: "MobiCom"
   where: "Proceedings of ACM MobiCom"
   year: 2024
+  paper_url: "https://dl.acm.org/doi/10.1145/3636534.3649384"
 
 - title: "RF-Parrot: Wireless Eavesdropping on Wired Audio"
   authors: "Yanni Yang, Genglin Wang, Zhenlin An, Pengfei Hu, Xiuzhen Cheng, Guoming Zhang"
   venue: "INFOCOM"
   where: "IEEE INFOCOM"
   year: 2024
+  paper_url: "https://ieeexplore.ieee.org/document/10621385/"
   link: "https://genglinwang.github.io/RFRA4audio/"
 
 # ---- 2023 -------------------------------------------------------------------
@@ -198,6 +215,7 @@
   venue: "MobiCom"
   where: "Proceedings of ACM MobiCom"
   year: 2023
+  paper_url: "https://dl.acm.org/doi/10.1145/3570361.3592527"
   award: "Best Paper Runner-up Award"
   link: "https://xpengzhao.github.io/NeRF2/"
 
@@ -206,18 +224,21 @@
   venue: "SenSys"
   where: "Proceedings of ACM SenSys"
   year: 2023
+  paper_url: "https://dl.acm.org/doi/10.1145/3625687.3625802"
 
 - title: "Inducing Wireless Chargers to Voice Out for Inaudible Command Attacks"
   authors: "Donghui Dai, Zhenlin An, Lei Yang"
   venue: "IEEE S&P"
   where: "IEEE Symposium on Security and Privacy (Oakland)"
   year: 2023
+  paper_url: "https://ieeexplore.ieee.org/document/10179363/"
 
 - title: "MagCode: NFC-Enabled Barcodes for NFC-Disabled Smartphones"
   authors: "Donghui Dai, Zhenlin An, Qingrui Pan, Lei Yang"
   venue: "MobiCom"
   where: "Proceedings of ACM MobiCom"
   year: 2023
+  paper_url: "https://dl.acm.org/doi/10.1145/3570361.3592528"
   link: "https://donghui-dai.github.io/magcode/"
 
 - title: "NFChain: A Practical Fingerprinting Scheme for NFC Tag Authentication"
@@ -225,18 +246,21 @@
   venue: "INFOCOM"
   where: "IEEE INFOCOM"
   year: 2023
+  paper_url: "https://ieeexplore.ieee.org/document/10229040/"
 
 - title: "Transfer Beamforming via Beamforming for Transfer"
   authors: "Xueyuan Yang, Zhenlin An, Xiaopeng Zhao, Lei Yang"
   venue: "INFOCOM"
   where: "IEEE INFOCOM"
   year: 2023
+  paper_url: "https://ieeexplore.ieee.org/document/10229106/"
 
 - title: "Revisiting Backscatter Frequency Drifts for Fingerprinting RFIDs: A Perspective of Frequency Resolution"
   authors: "Qingrui Pan, Zhenlin An, Xiaopeng Zhao, Lei Yang"
   venue: "SECON"
   where: "IEEE SECON"
   year: 2023
+  paper_url: "https://ieeexplore.ieee.org/document/10287428/"
   award: "Best Paper Award"
 
 - title: "MagCode: Bringing NFC Feature to All Smartphones (Demo)"
@@ -244,6 +268,7 @@
   venue: "Demo"
   where: "Proceedings of ACM MobiCom"
   year: 2023
+  paper_url: "https://dl.acm.org/doi/10.1145/3570361.3614079"
   link: "https://donghui-dai.github.io/magcode/"
 
 - title: "Radio Frequency Neural Networks for Wireless Sensing (Demo)"
@@ -251,12 +276,14 @@
   venue: "Demo"
   where: "Proceedings of ACM MobiCom"
   year: 2023
+  paper_url: "https://dl.acm.org/doi/10.1145/3570361.3614063"
 
 - title: "A Bi-LSTM Approach for Modelling Movement Uncertainty of Crowdsourced Human Trajectories under Complex Urban Environments"
   authors: "Yue Yu, Yepeng Yao, Zhewei Liu, Zhenlin An, Biyu Chen, Liang Chen, Ruizhi Chen"
   venue: "JAG"
   where: "International Journal of Applied Earth Observation and Geoinformation"
   year: 2023
+  paper_url: "https://doi.org/10.1016/j.jag.2023.103412"
 
 # ---- 2022 -------------------------------------------------------------------
 - title: "Empowering Smart Buildings with Self-Sensing Concrete for Structural Health Monitoring"
@@ -264,6 +291,7 @@
   venue: "SIGCOMM"
   where: "Proceedings of ACM SIGCOMM"
   year: 2022
+  paper_url: "https://dl.acm.org/doi/10.1145/3544216.3544270"
   link: "https://anplus.github.io/In-concrete-Backscatter/"
 
 - title: "RF-DNA: Large-Scale Physical-Layer Identifications of RFIDs via Dual Natural Attributes"
@@ -271,36 +299,42 @@
   venue: "MobiCom"
   where: "Proceedings of ACM MobiCom"
   year: 2022
+  paper_url: "https://dl.acm.org/doi/10.1145/3495243.3517028"
 
 - title: "Localizing RFIDs in Pixel Dimensions"
   authors: "Zhenlin An, Qiongzheng Lin, Lei Yang, Yi Guo, Ping Li"
   venue: "ACM TOSN"
   where: "ACM Transactions on Sensor Networks"
   year: 2022
+  paper_url: "https://dl.acm.org/doi/10.1145/3517012"
 
 - title: "Tagcaster: Activating Wireless Voice of Electronic Toll Collection Systems with Zero Start-up Cost"
   authors: "Zhenlin An, Qiongzheng Lin, Lei Yang, Lei Xie"
   venue: "IEEE/ACM ToN"
   where: "IEEE/ACM Transactions on Networking"
   year: 2022
+  paper_url: "https://ieeexplore.ieee.org/document/9766406/"
 
 - title: "LSAB: Enhancing Spatio-Temporal Efficiency of AoA Tracking Systems"
   authors: "Qingrui Pan, Zhenlin An, Lei Yang, Qiongzheng Lin"
   venue: "ACM TOSN"
   where: "ACM Transactions on Sensor Networks"
   year: 2022
+  paper_url: "https://dl.acm.org/doi/10.1145/3534123"
 
 - title: "LSAB: Enhancing Spatio-Temporal Efficiency of AoA Tracking Systems"
   authors: "Qingrui Pan, Zhenlin An, Qiongzheng Lin, Lei Yang"
   venue: "INFOCOM"
   where: "IEEE INFOCOM"
   year: 2022
+  paper_url: "https://ieeexplore.ieee.org/document/9796679/"
 
 - title: "Constructing Smart Buildings with In-Concrete Backscatter Networks (Demo)"
   authors: "Zheng Gong, Zhenlin An, Jingyu Tong, Donghui Dai, Lei Yang"
   venue: "Demo"
   where: "Proceedings of ACM MobiCom"
   year: 2022
+  paper_url: "https://dl.acm.org/doi/10.1145/3495243.3558756"
   award: "Best Demo Runner-up Award"
   link: "https://anplus.github.io/In-concrete-Backscatter/"
 
@@ -309,6 +343,7 @@
   venue: "Demo"
   where: "Proceedings of ACM MobiCom"
   year: 2022
+  paper_url: "https://dl.acm.org/doi/10.1145/3495243.3558763"
   link: "https://anplus.github.io/magsound/"
 
 # ---- 2021 -------------------------------------------------------------------
@@ -317,30 +352,35 @@
   venue: "MobiCom"
   where: "Proceedings of ACM MobiCom"
   year: 2021
+  paper_url: "https://dl.acm.org/doi/10.1145/3447993.3448631"
 
 - title: "Turbocharging Deep Backscatter Through Constructive Power Surges with a Single RF Source"
   authors: "Zhenlin An, Qiongzheng Lin, Qingrui Pan, Lei Yang"
   venue: "INFOCOM"
   where: "IEEE INFOCOM"
   year: 2021
+  paper_url: "https://ieeexplore.ieee.org/document/9488871/"
 
 - title: "Identifying UHF RFIDs in Range of Readers with WiFi"
   authors: "Zhenlin An, Lei Yang, Qiongzheng Lin"
   venue: "IEEE/ACM ToN"
   where: "IEEE/ACM Transactions on Networking"
   year: 2021
+  paper_url: "https://ieeexplore.ieee.org/document/9354451/"
 
 - title: "RegNet: A Neural Network Model for Predicting Regional Desirability with VGI Data"
   authors: "Wenzhong Shi, Zhewei Liu, Zhenlin An, Pengfei Chen"
   venue: "IJGIS"
   where: "International Journal of Geographical Information Science"
   year: 2021
+  paper_url: "https://www.tandfonline.com/doi/full/10.1080/13658816.2020.1768261"
 
 - title: "On Cross-Technology Mutualism in the Internet of Things: Communication and Localization (PhD Thesis)"
   authors: "Zhenlin An"
   venue: "Thesis"
   where: "Hong Kong Polytechnic University"
   year: 2021
+  paper_url: "https://ira.lib.polyu.edu.hk/handle/10397/93840"
 
 # ---- 2020 -------------------------------------------------------------------
 - title: "General-Purpose Deep Tracking Platform Across Protocols for the Internet of Things"
@@ -348,24 +388,28 @@
   venue: "MobiSys"
   where: "Proceedings of ACM MobiSys"
   year: 2020
+  paper_url: "https://dl.acm.org/doi/10.1145/3386901.3389029"
 
 - title: "Revitalizing Ultrasonic Positioning Systems for Ultrasound-Incapable Smart Devices"
   authors: "Zhenlin An, Qiongzheng Lin, Lei Yang, Yi Guo"
   venue: "IEEE TMC"
   where: "IEEE Transactions on Mobile Computing"
   year: 2020
+  paper_url: "https://ieeexplore.ieee.org/document/8994094/"
 
 - title: "Acquiring Bloom Filters Across Commercial RFIDs in Physical Layer"
   authors: "Zhenlin An, Qiongzheng Lin, Lei Yang, Wei Lou, Lei Xie"
   venue: "IEEE/ACM ToN"
   where: "IEEE/ACM Transactions on Networking"
   year: 2020
+  paper_url: "https://ieeexplore.ieee.org/document/9099384/"
 
 - title: "RFCamera: Identifying RFIDs in Pixel Dimensions"
   authors: "Qiongzheng Lin, Lei Yang, Zhenlin An, Yi Guo, Ping Li"
   venue: "SECON"
   where: "IEEE SECON"
   year: 2020
+  paper_url: "https://ieeexplore.ieee.org/document/9158430/"
   award: "Best Paper Award"
 
 # ---- 2019 -------------------------------------------------------------------
@@ -374,12 +418,14 @@
   venue: "MobiCom"
   where: "Proceedings of ACM MobiCom"
   year: 2019
+  paper_url: "https://dl.acm.org/doi/10.1145/3300061.3300139"
 
 - title: "Embracing Tag Collisions: Acquiring Bloom Filters Across RFIDs in Physical Layer"
   authors: "Zhenlin An, Qiongzheng Lin, Lei Yang, Wei Lou"
   venue: "INFOCOM"
   where: "IEEE INFOCOM"
   year: 2019
+  paper_url: "https://ieeexplore.ieee.org/document/8737432/"
   award: "Best-in-Session Presentation Award"
 
 - title: "Towards Physical-Layer Vibration Sensing with RFIDs"
@@ -387,24 +433,28 @@
   venue: "INFOCOM"
   where: "IEEE INFOCOM"
   year: 2019
+  paper_url: "https://ieeexplore.ieee.org/document/8737592/"
 
 - title: "Tash: Toward Selective Reading as Hash Primitives for Gen2 RFIDs"
   authors: "Qiongzheng Lin, Lei Yang, Chunhui Duan, Zhenlin An"
   venue: "IEEE/ACM ToN"
   where: "IEEE/ACM Transactions on Networking"
   year: 2019
+  paper_url: "https://ieeexplore.ieee.org/document/8642518/"
 
 - title: "RFID Harmonic for Vibration Sensing"
   authors: "Ping Li, Zhenlin An, Lei Yang, Panlong Yang, Qiongzheng Lin"
   venue: "IEEE TMC"
   where: "IEEE Transactions on Mobile Computing"
   year: 2019
+  paper_url: "https://ieeexplore.ieee.org/document/8946594/"
 
 - title: "Activating Wireless Voice for E-Toll Collection Systems with Zero Start-up Cost (Demo)"
   authors: "Zhenlin An, Lei Yang, Qiongzheng Lin"
   venue: "Demo"
   where: "Proceedings of ACM MobiCom"
   year: 2019
+  paper_url: "https://dl.acm.org/doi/10.1145/3300061.3343363"
 
 # ---- 2018 -------------------------------------------------------------------
 - title: "Cross-Frequency Communication: Near-Field Identification of UHF RFIDs with WiFi!"
@@ -412,6 +462,7 @@
   venue: "MobiCom"
   where: "Proceedings of ACM MobiCom"
   year: 2018
+  paper_url: "https://dl.acm.org/doi/10.1145/3241539.3241569"
 
 # ---- 2017 -------------------------------------------------------------------
 - title: "Analog On-Tag Hashing: Towards Selective Reading as Hash Primitives in Gen2 RFID Systems"
@@ -419,3 +470,4 @@
   venue: "MobiCom"
   where: "Proceedings of ACM MobiCom"
   year: 2017
+  paper_url: "https://dl.acm.org/doi/10.1145/3117811.3117835"

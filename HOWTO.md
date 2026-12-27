@@ -32,9 +32,12 @@
   venue: "MobiCom"
   where: "Proceedings of ACM MobiCom"
   year: 2026
+  paper_url: "https://..."       # 标题链接，指向论文详情页
   award: "Best Paper Award"      # 可选
-  link: "https://..."            # 可选
+  link: "https://..."            # 可选，单独的项目主页
 ```
+
+arXiv 预印本的 `venue` 填 `"arXiv"`，`where` 填 `"arXiv preprint"`，`paper_url` 填 `https://arxiv.org/abs/论文编号`。预印本统一置顶，编号链接与年份显示在同一行。
 
 规则:你的名字会自动加粗 + 下划线;co-first 在名字后直接写 `*`(如 `"Xiaopeng Zhao*, Zhenlin An*, ..."`);年份分组和排序是自动的。
 
