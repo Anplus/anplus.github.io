@@ -202,11 +202,10 @@ a.chip:hover { background: var(--accent); color: #fff; text-decoration: none; }
   margin-top: 0.15rem;
 }
 .pub-title { font-weight: 600; }
-.pub-title a { color: var(--ink); }
-.pub-title a:hover { color: var(--accent); }
 .pub-authors { font-size: 0.95rem; color: var(--ink-light); }
 .pub-authors .me { color: var(--ink); font-weight: 700; text-decoration: underline; }
 .pub-where { font-size: 0.92rem; color: var(--ink-light); font-style: italic; }
+.pub-where a { font-style: normal; font-weight: 600; white-space: nowrap; }
 .pub-award {
   color: #a8442c;
   font-size: 0.92rem;
