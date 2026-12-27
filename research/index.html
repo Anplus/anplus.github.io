@@ -48,14 +48,37 @@
 <main class="wrap">
   <h1 id="research">Research</h1>
 
-<p>Our group designs and builds wireless networking and mobile computing systems, validated through end-to-end implementations on custom hardware or off-the-shelf equipment. Our work is organized around three directions: <strong>AI for Wireless</strong>, which uses learning to model, design, and run radio systems; <strong>Wireless for AI</strong>, which turns radios into the senses, the compute, and the infrastructure of AI systems; and <strong>Pervasive Low-Power IoT</strong>, the connectivity fabric that grounds both in the physical world. Below are the major themes and selected publications from each. The complete list lives on the <a href="/publications/">Publications</a> page.</p>
+<p>Our group builds and tests wireless networking and mobile computing systems on both custom and off-the-shelf hardware. Our research spans <a href="#ai-for-wireless">AI for Wireless</a>, <a href="#wireless-for-ai">Wireless for AI</a>, <a href="#smart-glasses">Smart Glasses</a>, and <a href="#pervasive-low-power-iot">Pervasive Low-Power IoT</a>. Each section highlights selected work. See <a href="/publications/">Publications</a> for the full list.</p>
 
 <figure class="research-fig">
-<div class="fig-scroll"><svg viewBox="0 0 880 300" xmlns="http://www.w3.org/2000/svg" fill="#1c2025" role="img" aria-labelledby="ov-title">
-  <title id="ov-title">Research overview: AI for Wireless and Wireless for AI form a loop, both built on pervasive low-power IoT that connects the physical world.</title>
+<div class="fig-scroll"><svg viewBox="0 -90 880 390" xmlns="http://www.w3.org/2000/svg" fill="#1c2025" role="img" aria-labelledby="ov-title">
+  <title id="ov-title">Smart glasses bring AI for Wireless and Wireless for AI into view. Pervasive low-power IoT connects both to the physical world.</title>
   <defs>
     <marker id="ov-ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a94a3" /></marker>
   </defs>
+  <!-- Smart glasses -->
+  <g transform="translate(0 -80)">
+    <rect x="10" width="860" height="64" rx="10" fill="#f2eefa" stroke="#d8cdec" />
+    <rect x="10" width="6" height="64" rx="3" fill="#675098" />
+    <g transform="translate(32 22)" fill="#fff" stroke="#675098" stroke-width="2.5" stroke-linejoin="round">
+      <path d="M0,2 Q9,-1 20,2 L18,12 Q17,18 10,18 Q3,18 2,12 Z M27,2 Q36,-1 47,2 L45,12 Q44,18 37,18 Q30,18 29,12 Z" />
+      <path d="M20,5 Q23.5,3 27,5" fill="none" />
+    </g>
+    <text x="94" y="27" class="rf-h">Smart Glasses</text>
+    <text x="94" y="47" class="rf-t">AI assistants that see what you see</text>
+    <g font-size="12" font-weight="600" fill="#60448b" text-anchor="middle">
+      <rect x="429" y="20" width="126" height="24" rx="12" fill="#fff" stroke="#bfaddd" />
+      <text x="492" y="36">Efficient vision</text>
+      <rect x="565" y="20" width="154" height="24" rx="12" fill="#fff" stroke="#bfaddd" />
+      <text x="642" y="36">Radio visualization</text>
+      <rect x="729" y="20" width="116" height="24" rx="12" fill="#fff" stroke="#bfaddd" />
+      <text x="787" y="36">GUI agents</text>
+    </g>
+    <path d="M36,90 V68" fill="none" stroke="#8a94a3" stroke-width="1.5" marker-end="url(#ov-ah)" />
+    <path d="M526,90 V68" fill="none" stroke="#8a94a3" stroke-width="1.5" marker-end="url(#ov-ah)" />
+    <text x="46" y="84" class="rf-m">radio maps</text>
+    <text x="536" y="84" class="rf-m">sensing and edge computing</text>
+  </g>
   <!-- AI for Wireless -->
   <rect x="10" y="14" width="370" height="136" rx="10" fill="#eaf1fa" stroke="#c9d8ec" />
   <rect x="10" y="14" width="6" height="136" rx="3" fill="#1d4f8f" />
@@ -106,7 +129,7 @@
   <text x="440" y="282" text-anchor="middle" class="rf-t">Physical world — people · homes · buildings · concrete · water · the human body</text>
 </svg>
 </div>
-<figcaption>How the three directions fit together: AI makes radios smarter, radios give AI perception, compute, and infrastructure, and pervasive low-power IoT connects both to the physical world.</figcaption>
+<figcaption>AI helps us model wireless networks, and signals from connected devices help AI sense the physical world. Smart glasses bring that information into the wearer's field of view.</figcaption>
 </figure>
 
 <h2 id="ai-for-wireless">AI for Wireless</h2>
@@ -242,6 +265,7 @@
   <ul>
     <li><em>Agentic networks</em> — <a href="https://pervasive-intelligence-lab.github.io/agentic-sionna/">AutoNetSim</a> (ICNP’26)</li>
     <li><em>Radio twins and neural RF fields</em> — <a href="https://xpengzhao.github.io/NeRF2/">NeRF2</a> (MobiCom’23), <a href="https://pervasive-intelligence-lab.github.io/radiosight/">RadioSight</a> (MobiCom’26), RadioTwin (DySPAN’25), RIS-NeRF2 (INFOCOM’25 / TMC’26)</li>
+    <li><em>Multi-band measurements</em> — <a href="https://arxiv.org/abs/2612.08298">RF Rendering Benchmark</a> (arXiv preprint, 2026)</li>
     <li><em>AI for localization</em> — LocGPT (MobiSys’24), <a href="https://www.youtube.com/watch?v=-zrk6UHad0w">iArk</a> (MobiSys’20)</li>
     <li><em>AI for communication</em> — <a href="https://arxiv.org/abs/2611.29885">G-Wave</a> (waveform discovery, arXiv’26), XiTuXi (SenSys’23), Transfer Beamforming (INFOCOM’23), ColiCode (MobiCom’21)</li>
   </ul>
@@ -367,8 +391,114 @@
 
   <ul>
     <li><em>Wireless sensing for physical AI</em> — RFCamera (SECON’20), <a href="https://leekyfeeder.github.io/results/">LeakyFeeder</a> (SenSys’25), <a href="https://anplus.github.io/metasonic/">MetaSonic</a> (RAL’25), Ultrasound Localization (MobiCom’19)</li>
+    <li><em>Radar simulation for human sensing</em> — <a href="https://arxiv.org/abs/2612.15604">HumaRadar</a> (arXiv preprint, 2026)</li>
     <li><em>Vibration sensing</em> — mmWave (TMC’24), RFID (INFOCOM’19)</li>
     <li><em>In-sensor computing</em> — RF Neural Networks (MobiHoc’24), Binary Optical ML (MobiCom’24)</li>
+  </ul>
+</div>
+
+<h2 id="smart-glasses">Smart Glasses</h2>
+
+<p><strong>We see smart glasses as the next smartphone and the most natural way to interact with AI assistants.</strong> Imagine looking at your phone and asking, “Which button do I tap?” An assistant that sees what you see could point right to it. We want that kind of help to be available all day, wherever you look.</p>
+
+<figure class="research-fig glasses-fig">
+<svg viewBox="0 0 880 268" xmlns="http://www.w3.org/2000/svg" fill="#1c2025" role="img" aria-labelledby="sg-title sg-desc">
+  <title id="sg-title">Efficient vision, radio visualization, and GUI agents on smart glasses</title>
+  <desc id="sg-desc">A camera on the bridge captures color images on demand. One lens shows a Wi-Fi coverage map over a room. The other highlights a button on a phone seen at an angle.</desc>
+  <defs>
+    <path id="sg-lens" d="M100 87 Q104 72 133 70 Q268 58 376 79 Q407 85 400 112 L383 174 Q372 209 327 212 Q248 218 168 209 Q124 204 115 166 Z" />
+    <clipPath id="sg-room"><use href="#sg-lens" /></clipPath>
+    <clipPath id="sg-desk"><use href="#sg-lens" transform="translate(880 0) scale(-1 1)" /></clipPath>
+    <radialGradient id="sg-signal" gradientUnits="userSpaceOnUse" cx="196" cy="150" r="190" gradientTransform="translate(0 87) scale(1 .42)">
+      <stop stop-color="#ee7841" />
+      <stop offset=".31" stop-color="#ffc762" />
+      <stop offset=".6" stop-color="#70d2b2" />
+      <stop offset="1" stop-color="#528cd6" />
+    </radialGradient>
+  </defs>
+  <rect x="10" y="4" width="860" height="260" rx="12" fill="#f7f6fb" stroke="#ded8ed" />
+
+  <!-- The frame and the camera on the bridge -->
+  <g stroke="#253a57" fill="none" stroke-linecap="round">
+    <path d="M103 96 L169 41 Q180 33 202 42 L216 48 M777 96 L711 41 Q700 33 678 42 L664 48" stroke-width="10" />
+    <path d="M86 88 Q191 54 365 85 Q440 96 515 85 Q689 54 794 88 M398 120 Q440 94 482 120" stroke-width="16" />
+  </g>
+  <circle cx="440" cy="96" r="14" fill="#253a57" />
+  <circle cx="440" cy="96" r="8" fill="#0e1d30" stroke="#abc6ee" stroke-width="2" />
+  <circle cx="442" cy="94" r="2.5" fill="white" />
+  <path d="M440 56 V78" stroke="#675098" stroke-width="1.5" />
+
+  <!-- RadioLens: signal contours projected onto the floor -->
+  <g clip-path="url(#sg-room)">
+    <rect x="90" y="60" width="325" height="160" fill="#e8eff6" />
+    <path d="M90 58 L169 70 V142 L90 194 Z M329 65 L410 51 V194 L329 142 Z" fill="#d0deec" />
+    <rect x="243" y="85" width="66" height="40" fill="#badcf5" stroke="#fff" stroke-width="4" />
+    <path d="M276 85 V125 M243 105 H309" stroke="white" stroke-width="3" />
+    <path d="M169 142 H329 L456 220 H50 Z" fill="url(#sg-signal)" />
+    <g stroke="white" fill="none" opacity=".6">
+      <ellipse cx="196" cy="150" rx="45" ry="17" />
+      <ellipse cx="196" cy="150" rx="88" ry="32" />
+      <ellipse cx="196" cy="150" rx="130" ry="48" />
+      <ellipse cx="196" cy="150" rx="172" ry="64" />
+    </g>
+    <path d="M171 151 V129 H222 V151 M177 129 V152 M216 129 V152" fill="#e2eaf2" stroke="#5c7087" stroke-width="2" />
+    <path d="M171 129 H222" stroke="#5c7087" stroke-width="5" />
+    <rect x="183" y="119" width="27" height="8" rx="3" fill="#253a57" />
+    <g stroke="#1d4f8f" fill="none" stroke-linecap="round" stroke-width="2.8">
+      <path d="M182 99 Q196 86 211 99 M187 105 Q196 96 206 105 M193 110 Q196 107 200 110" />
+    </g>
+    <circle cx="196" cy="115" r="1.7" fill="#1d4f8f" />
+  </g>
+
+  <!-- GlassGround: a target on a phone viewed through the camera -->
+  <g clip-path="url(#sg-desk)">
+    <rect x="470" y="60" width="320" height="160" fill="#d7e1ed" />
+    <path d="M470 119 L790 91 V220 H470 Z" fill="#eddfce" />
+    <path d="M721 92 L783 88 L798 194 L736 199 Z" fill="#fcfbf7" stroke="#c6b39c" stroke-width="2" />
+    <path d="M736 100 L789 95 M738 107 L790 102 M740 114 L792 109" stroke="#cbd6e4" stroke-width="2" />
+    <g transform="translate(547 81) rotate(-11)">
+      <rect width="94" height="163" rx="13" fill="#253a57" />
+      <rect x="5" y="5" width="84" height="153" rx="9" fill="white" />
+      <rect x="35" y="7" width="24" height="5" rx="2.5" fill="#253a57" />
+      <text x="14" y="33" font-weight="700" font-size="12">Wi-Fi</text>
+      <path d="M15 45 H78 M15 55 H60 M15 106 H74 M15 116 H56" stroke="#ccd8e5" stroke-width="5" stroke-linecap="round" />
+      <rect x="13" y="67" width="68" height="23" rx="5" fill="#1d4f8f" />
+      <text x="47" y="83" text-anchor="middle" fill="white" font-weight="600" font-size="12">Connect</text>
+      <rect x="9" y="63" width="76" height="31" rx="7" fill="none" stroke="#008563" stroke-width="2.5" />
+    </g>
+    <path d="M648 142 L668 130 H680" fill="none" stroke="#08775c" stroke-width="2" />
+    <circle cx="648" cy="142" r="4" fill="#08775c" />
+    <rect x="676" y="117" width="72" height="26" rx="13" fill="#08775c" />
+    <text x="712" y="134" text-anchor="middle" font-weight="700" font-size="13" fill="white">Tap here</text>
+  </g>
+  <g stroke="#253a57" stroke-width="9" fill="none" stroke-linejoin="round">
+    <use href="#sg-lens" />
+    <use href="#sg-lens" transform="translate(880 0) scale(-1 1)" />
+  </g>
+  <g text-anchor="middle">
+    <text x="440" y="31" class="rf-h">EventBridgeVLM</text>
+    <text x="440" y="48" class="rf-t">Scene changes trigger color frames</text>
+    <text x="250" y="242" class="rf-h">RadioLens</text>
+    <text x="630" y="242" class="rf-h">GlassGround</text>
+  </g>
+</svg>
+
+<figcaption>RadioLens overlays Wi-Fi coverage on a room. GlassGround tests whether an agent can find a button from the wearer's point of view.</figcaption>
+</figure>
+
+<p><strong>Efficient AI on glasses.</strong> Capturing and processing video continuously drains a small battery. EventBridgeVLM uses a low-power event camera to track changes in the scene and trigger a color image only when needed. The changes between images also tell the vision-language model what moved.</p>
+
+<p><strong>Making radio signals visible.</strong> With RadioLens, you can see wireless coverage overlaid on the room around you. As you walk through the room, you can spot where the signal weakens and see how those areas line up with walls and furniture.</p>
+
+<p><strong>AI agents on glasses.</strong> A graphical user interface (GUI) agent looking through glasses often sees a phone screen at an angle or through glare. GlassGround pairs these camera views with screenshots of the same tasks. We use those pairs to measure and improve how accurately an agent can locate the button or icon you need. Our broader goal is to build agents that can guide you through tasks across devices and in the physical world.</p>
+
+<div class="thrust-works">
+  <p><strong>Representative work</strong></p>
+
+  <ul>
+    <li><em>Low-power vision</em> — <a href="https://arxiv.org/abs/2612.03156">EventBridgeVLM</a> (arXiv preprint, 2026)</li>
+    <li><em>Radio visualization</em> — <a href="https://dl.acm.org/doi/abs/10.1145/3860945.3860948">RadioLens</a> (ACM GetMobile, 2026)</li>
+    <li><em>GUI grounding</em> — <a href="https://arxiv.org/abs/2611.33760">GlassGround</a> (arXiv preprint, 2026)</li>
   </ul>
 </div>
 
