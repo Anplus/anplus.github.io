@@ -1,8 +1,31 @@
-<svg viewBox="0 0 880 300" xmlns="http://www.w3.org/2000/svg" fill="#1c2025" role="img" aria-labelledby="ov-title">
-  <title id="ov-title">Research overview: AI for Wireless and Wireless for AI form a loop, both built on pervasive low-power IoT that connects the physical world.</title>
+<svg viewBox="0 -90 880 390" xmlns="http://www.w3.org/2000/svg" fill="#1c2025" role="img" aria-labelledby="ov-title">
+  <title id="ov-title">Smart glasses bring AI for Wireless and Wireless for AI into view. Pervasive low-power IoT connects both to the physical world.</title>
   <defs>
     <marker id="ov-ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8a94a3"/></marker>
   </defs>
+  <!-- Smart glasses -->
+  <g transform="translate(0 -80)">
+    <rect x="10" width="860" height="64" rx="10" fill="#f2eefa" stroke="#d8cdec"/>
+    <rect x="10" width="6" height="64" rx="3" fill="#675098"/>
+    <g transform="translate(32 22)" fill="#fff" stroke="#675098" stroke-width="2.5" stroke-linejoin="round">
+      <path d="M0,2 Q9,-1 20,2 L18,12 Q17,18 10,18 Q3,18 2,12 Z M27,2 Q36,-1 47,2 L45,12 Q44,18 37,18 Q30,18 29,12 Z"/>
+      <path d="M20,5 Q23.5,3 27,5" fill="none"/>
+    </g>
+    <text x="94" y="27" class="rf-h">Smart Glasses</text>
+    <text x="94" y="47" class="rf-t">AI assistants that see what you see</text>
+    <g font-size="12" font-weight="600" fill="#60448b" text-anchor="middle">
+      <rect x="429" y="20" width="126" height="24" rx="12" fill="#fff" stroke="#bfaddd"/>
+      <text x="492" y="36">Efficient vision</text>
+      <rect x="565" y="20" width="154" height="24" rx="12" fill="#fff" stroke="#bfaddd"/>
+      <text x="642" y="36">Radio visualization</text>
+      <rect x="729" y="20" width="116" height="24" rx="12" fill="#fff" stroke="#bfaddd"/>
+      <text x="787" y="36">GUI agents</text>
+    </g>
+    <path d="M36,90 V68" fill="none" stroke="#8a94a3" stroke-width="1.5" marker-end="url(#ov-ah)"/>
+    <path d="M526,90 V68" fill="none" stroke="#8a94a3" stroke-width="1.5" marker-end="url(#ov-ah)"/>
+    <text x="46" y="84" class="rf-m">radio maps</text>
+    <text x="536" y="84" class="rf-m">sensing and edge computing</text>
+  </g>
   <!-- AI for Wireless -->
   <rect x="10" y="14" width="370" height="136" rx="10" fill="#eaf1fa" stroke="#c9d8ec"/>
   <rect x="10" y="14" width="6" height="136" rx="3" fill="#1d4f8f"/>

@@ -1,6 +1,6 @@
 # =============================================================================
 # RESEARCH HIGHLIGHTS shown on the About page (the venue-chip sections).
-# Each section: a title, an optional one-line lead, and groups of works.
+# Each section: a title, optional url and one-line lead, and groups of works.
 # Each work: name, venue chip text, optional url.
 #
 # To add a work, append under the right group:
@@ -21,6 +21,9 @@
           venue: "DySPAN'25"
         - name: "RIS-NeRF2"
           venue: "INFOCOM'25 / TMC'26"
+        - name: "RF Rendering Benchmark"
+          venue: "arXiv'26"
+          url: "https://arxiv.org/abs/2612.08298"
     - label: "RL for Antenna Design"
       works:
         - name: "ColiCode"
@@ -41,6 +44,11 @@
       works:
         - name: "RFCamera"
           venue: "SECON'20"
+    - label: "Radar Simulation"
+      works:
+        - name: "HumaRadar"
+          venue: "arXiv'26"
+          url: "https://arxiv.org/abs/2612.15604"
     - label: "Acoustic"
       works:
         - name: "Earbuds Gesture"
@@ -106,6 +114,23 @@
         - name: "NFC Fingerprinting"
           venue: "INFOCOM'23"
 
-- section: "On-going Direction: Embodied & Spatial AI"
-  lead: "AR/VR glasses powered by efficient physical AI and 3D vision-language models for spatial computing."
+- section: "Smart Glasses for Embodied and Spatial AI"
+  url: "/research/#smart-glasses"
+  lead: "We study how smart glasses can give AI assistants the wearer's view of the world and put guidance directly in their line of sight."
+  groups:
+    - label: "Efficient AI"
+      works:
+        - name: "EventBridgeVLM"
+          venue: "arXiv'26"
+          url: "https://arxiv.org/abs/2612.03156"
+    - label: "Radio Visualization"
+      works:
+        - name: "RadioLens"
+          venue: "GetMobile'26"
+          url: "https://dl.acm.org/doi/abs/10.1145/3860945.3860948"
+    - label: "GUI Agents"
+      works:
+        - name: "GlassGround"
+          venue: "arXiv'26"
+          url: "https://arxiv.org/abs/2611.33760"
 

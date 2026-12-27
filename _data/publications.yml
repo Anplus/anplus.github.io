@@ -9,6 +9,7 @@
 #   year: 2026
 #   award: "Best Paper Award"   # optional, delete if none
 #   link: "https://..."         # optional project/PDF page, delete if none
+#   link_label: "Paper"         # optional, defaults to Project Page
 #
 # Your name is bolded + underlined automatically; * is rendered as-is.
 # =============================================================================
@@ -27,6 +28,46 @@
   year: 2027
 
 # ---- 2026 -------------------------------------------------------------------
+- title: "HumaRadar: A High-Fidelity Differentiable Millimeter-Wave Radar Simulator for Human Sensing"
+  authors: "Runnan Si, Raied Caromi, Samuel Berweger, Jelena Senic, Camillo Gentile, Longfei Shangguan, Kyle Jamieson, Zhenlin An"
+  venue: "arXiv"
+  where: "arXiv preprint"
+  year: 2026
+  link: "https://arxiv.org/abs/2612.15604"
+  link_label: "arXiv:2612.15604"
+
+- title: "Benchmarking Radio-Frequency Rendering with Large-Scale Multi-Band Real-World Measurements"
+  authors: "Jiaying Du, Lihao Zhang, Runnan Si, Siraphop Saisa-ard, Anuraag Bodi, Camillo Gentile, Nada Golmie, Haijian Sun, Zhenlin An"
+  venue: "arXiv"
+  where: "arXiv preprint"
+  year: 2026
+  link: "https://arxiv.org/abs/2612.08298"
+  link_label: "arXiv:2612.08298"
+
+- title: "EventBridgeVLM: Always-On Events, On-Demand RGB for Efficient Video-Language Understanding"
+  authors: "Hongbo Lan, Junbo Li, Jiaying Du, Zhenlin An, Minghan Li, Longfei Shangguan"
+  venue: "arXiv"
+  where: "arXiv preprint"
+  year: 2026
+  link: "https://arxiv.org/abs/2612.03156"
+  link_label: "arXiv:2612.03156"
+
+- title: "GlassGround: GUI Grounding Beyond Native Screenshots with Egocentric Wearable Vision"
+  authors: "Yun Wang, Siyue Sun, Jiaying Du, Xinyi Wei, Xiaoming Zhai, Zhenlin An, Ninghao Liu"
+  venue: "arXiv"
+  where: "arXiv preprint"
+  year: 2026
+  link: "https://arxiv.org/abs/2611.33760"
+  link_label: "arXiv:2611.33760"
+
+- title: "RadioLens: Seeing and Interacting with the Invisible Radio Environments"
+  authors: "Ethan Zhu, Jiaying Du, Lihao Zhang, Paul Kudyba, Zhenlin An, Haijian Sun"
+  venue: "GetMobile"
+  where: "ACM GetMobile: Mobile Computing and Communications"
+  year: 2026
+  link: "https://dl.acm.org/doi/abs/10.1145/3860945.3860948"
+  link_label: "ACM Digital Library"
+
 - title: "Multi-Scale Structural Supervision for Time-Series Forecasting"
   authors: "Yunfan Leng, Haijian Sun, Zhenlin An"
   venue: "TMLR"

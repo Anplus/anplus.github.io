@@ -39,7 +39,7 @@ My recent research is organized around the following directions (see [Publicatio
 
 {% for sec in site.data.highlights %}
 <div class="highlight-section">
-  <div class="hl-title">{{ sec.section }}</div>
+  <div class="hl-title">{% if sec.url %}<a href="{{ sec.url }}">{{ sec.section }}</a>{% else %}{{ sec.section }}{% endif %}</div>
   {% if sec.lead %}<div style="color: var(--ink-light); font-size: 0.95rem;">{{ sec.lead }}</div>{% endif %}
   {% for g in sec.groups %}
   <div class="highlight-line">

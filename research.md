@@ -5,11 +5,11 @@ permalink: /research/
 
 # Research
 
-Our group designs and builds wireless networking and mobile computing systems, validated through end-to-end implementations on custom hardware or off-the-shelf equipment. Our work is organized around three directions: **AI for Wireless**, which uses learning to model, design, and run radio systems; **Wireless for AI**, which turns radios into the senses, the compute, and the infrastructure of AI systems; and **Pervasive Low-Power IoT**, the connectivity fabric that grounds both in the physical world. Below are the major themes and selected publications from each. The complete list lives on the [Publications](/publications/) page.
+Our group builds and tests wireless networking and mobile computing systems on both custom and off-the-shelf hardware. Our research spans [AI for Wireless](#ai-for-wireless), [Wireless for AI](#wireless-for-ai), [Smart Glasses](#smart-glasses), and [Pervasive Low-Power IoT](#pervasive-low-power-iot). Each section highlights selected work. See [Publications](/publications/) for the full list.
 
 <figure class="research-fig">
 <div class="fig-scroll">{% include research/overview.svg %}</div>
-<figcaption>How the three directions fit together: AI makes radios smarter, radios give AI perception, compute, and infrastructure, and pervasive low-power IoT connects both to the physical world.</figcaption>
+<figcaption>AI helps us model wireless networks, and signals from connected devices help AI sense the physical world. Smart glasses bring that information into the wearer's field of view.</figcaption>
 </figure>
 
 ## AI for Wireless
@@ -30,6 +30,7 @@ Learning also reaches into the core functions of a radio. We use generative mode
 
 - *Agentic networks* — [AutoNetSim](https://pervasive-intelligence-lab.github.io/agentic-sionna/) (ICNP'26)
 - *Radio twins and neural RF fields* — [NeRF2](https://xpengzhao.github.io/NeRF2/) (MobiCom'23), [RadioSight](https://pervasive-intelligence-lab.github.io/radiosight/) (MobiCom'26), RadioTwin (DySPAN'25), RIS-NeRF2 (INFOCOM'25 / TMC'26)
+- *Multi-band measurements* — [RF Rendering Benchmark](https://arxiv.org/abs/2612.08298) (arXiv preprint, 2026)
 - *AI for localization* — LocGPT (MobiSys'24), [iArk](https://www.youtube.com/watch?v=-zrk6UHad0w) (MobiSys'20)
 - *AI for communication* — [G-Wave](https://arxiv.org/abs/2611.29885) (waveform discovery, arXiv'26), XiTuXi (SenSys'23), Transfer Beamforming (INFOCOM'23), ColiCode (MobiCom'21)
 </div>
@@ -51,8 +52,32 @@ At the scale of the network, wireless is becoming AI infrastructure in its own r
 **Representative work**
 
 - *Wireless sensing for physical AI* — RFCamera (SECON'20), [LeakyFeeder](https://leekyfeeder.github.io/results/) (SenSys'25), [MetaSonic](https://anplus.github.io/metasonic/) (RAL'25), Ultrasound Localization (MobiCom'19)
+- *Radar simulation for human sensing* — [HumaRadar](https://arxiv.org/abs/2612.15604) (arXiv preprint, 2026)
 - *Vibration sensing* — mmWave (TMC'24), RFID (INFOCOM'19)
 - *In-sensor computing* — RF Neural Networks (MobiHoc'24), Binary Optical ML (MobiCom'24)
+</div>
+
+## Smart Glasses
+
+**We see smart glasses as the next smartphone and the most natural way to interact with AI assistants.** Imagine looking at your phone and asking, “Which button do I tap?” An assistant that sees what you see could point right to it. We want that kind of help to be available all day, wherever you look.
+
+<figure class="research-fig glasses-fig">
+{% include research/smart-glasses.svg %}
+<figcaption>RadioLens overlays Wi-Fi coverage on a room. GlassGround tests whether an agent can find a button from the wearer's point of view.</figcaption>
+</figure>
+
+**Efficient AI on glasses.** Capturing and processing video continuously drains a small battery. EventBridgeVLM uses a low-power event camera to track changes in the scene and trigger a color image only when needed. The changes between images also tell the vision-language model what moved.
+
+**Making radio signals visible.** With RadioLens, you can see wireless coverage overlaid on the room around you. As you walk through the room, you can spot where the signal weakens and see how those areas line up with walls and furniture.
+
+**AI agents on glasses.** A graphical user interface (GUI) agent looking through glasses often sees a phone screen at an angle or through glare. GlassGround pairs these camera views with screenshots of the same tasks. We use those pairs to measure and improve how accurately an agent can locate the button or icon you need. Our broader goal is to build agents that can guide you through tasks across devices and in the physical world.
+
+<div class="thrust-works" markdown="1">
+**Representative work**
+
+- *Low-power vision* — [EventBridgeVLM](https://arxiv.org/abs/2612.03156) (arXiv preprint, 2026)
+- *Radio visualization* — [RadioLens](https://dl.acm.org/doi/abs/10.1145/3860945.3860948) (ACM GetMobile, 2026)
+- *GUI grounding* — [GlassGround](https://arxiv.org/abs/2611.33760) (arXiv preprint, 2026)
 </div>
 
 ## Pervasive Low-Power IoT
