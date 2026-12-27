@@ -11,7 +11,7 @@ permalink: /awards/
 <div class="year">2026</div>
 
 - [**NSF VINES Track 2: SCOPE-XR — Seeing the Channel: Optimizing Perception-aware Environments for XR**](https://www.nsf.gov/awardsearch/show-award?AWD_ID=2554332) (Co-PI)
-- **Lambda Research Grant Award** (PI, USD 2,000)
+- **Lambda Research Grant Award** (PI)
 - **UGA EC3 Grant** (PI, USD 10,000)
 - **UGA Teaming for Interdisciplinary Research (TIR) Pre-Seed Program Grant** (PI, USD 5,000)
 
