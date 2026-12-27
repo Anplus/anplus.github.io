@@ -67,16 +67,18 @@
     <text x="94" y="27" class="rf-h">Smart Glasses</text>
     <text x="94" y="47" class="rf-t">AI assistants that see what you see</text>
     <g font-size="12" font-weight="600" fill="#60448b" text-anchor="middle">
-      <rect x="429" y="20" width="126" height="24" rx="12" fill="#fff" stroke="#bfaddd" />
-      <text x="492" y="36">Efficient vision</text>
-      <rect x="565" y="20" width="154" height="24" rx="12" fill="#fff" stroke="#bfaddd" />
-      <text x="642" y="36">Radio visualization</text>
-      <rect x="729" y="20" width="116" height="24" rx="12" fill="#fff" stroke="#bfaddd" />
-      <text x="787" y="36">GUI agents</text>
+      <rect x="310" y="20" width="117" height="24" rx="12" fill="#fff" stroke="#bfaddd" />
+      <text x="368.5" y="36">Efficient vision</text>
+      <rect x="435" y="20" width="139" height="24" rx="12" fill="#fff" stroke="#bfaddd" />
+      <text x="504.5" y="36">Radio visualization</text>
+      <rect x="582" y="20" width="163" height="24" rx="12" fill="#fff" stroke="#bfaddd" />
+      <text x="663.5" y="36">Predictive beamforming</text>
+      <rect x="753" y="20" width="94" height="24" rx="12" fill="#fff" stroke="#bfaddd" />
+      <text x="800" y="36">GUI agents</text>
     </g>
     <path d="M36,90 V68" fill="none" stroke="#8a94a3" stroke-width="1.5" marker-end="url(#ov-ah)" />
     <path d="M526,90 V68" fill="none" stroke="#8a94a3" stroke-width="1.5" marker-end="url(#ov-ah)" />
-    <text x="46" y="84" class="rf-m">radio maps</text>
+    <text x="46" y="84" class="rf-m">radio maps and beam predictions</text>
     <text x="536" y="84" class="rf-m">sensing and edge computing</text>
   </g>
   <!-- AI for Wireless -->
@@ -129,7 +131,7 @@
   <text x="440" y="282" text-anchor="middle" class="rf-t">Physical world — people · homes · buildings · concrete · water · the human body</text>
 </svg>
 </div>
-<figcaption>AI helps us model wireless networks, and signals from connected devices help AI sense the physical world. Smart glasses bring that information into the wearer's field of view.</figcaption>
+<figcaption>AI helps us model wireless networks, and wireless signals help AI sense the physical world. Smart glasses can show us where coverage is strong and use what they see to keep us connected.</figcaption>
 </figure>
 
 <h2 id="ai-for-wireless">AI for Wireless</h2>
@@ -403,8 +405,8 @@
 
 <figure class="research-fig glasses-fig">
 <svg viewBox="0 0 880 268" xmlns="http://www.w3.org/2000/svg" fill="#1c2025" role="img" aria-labelledby="sg-title sg-desc">
-  <title id="sg-title">Efficient vision, radio visualization, and GUI agents on smart glasses</title>
-  <desc id="sg-desc">A camera on the bridge captures color images on demand. One lens shows a Wi-Fi coverage map over a room. The other highlights a button on a phone seen at an angle.</desc>
+  <title id="sg-title">Efficient vision, radio visualization, predictive beamforming, and GUI agents on smart glasses</title>
+  <desc id="sg-desc">A camera on the bridge captures color images on demand. The left lens shows a coverage map and a signal reflecting off a wall to reach the wearer when a pedestrian blocks the direct path. The right lens highlights a button on a phone.</desc>
   <defs>
     <path id="sg-lens" d="M100 87 Q104 72 133 70 Q268 58 376 79 Q407 85 400 112 L383 174 Q372 209 327 212 Q248 218 168 209 Q124 204 115 166 Z" />
     <clipPath id="sg-room"><use href="#sg-lens" /></clipPath>
@@ -448,6 +450,22 @@
       <path d="M182 99 Q196 86 211 99 M187 105 Q196 96 206 105 M193 110 Q196 107 200 110" />
     </g>
     <circle cx="196" cy="115" r="1.7" fill="#1d4f8f" />
+
+    <!-- RadioSight: the direct path crosses a pedestrian, the alternative reflects off the wall. -->
+    <path d="M210 123 L333 182" stroke="#5a5266" stroke-width="2.5" stroke-dasharray="5 4" />
+    <g fill="none" stroke-linejoin="round">
+      <path d="M210 123 L360 113 L333 182" stroke="white" stroke-width="6" />
+      <path d="M210 123 L360 113 L333 182" stroke="#6442a5" stroke-width="3" />
+    </g>
+    <g fill="#6442a5" stroke="white" stroke-width="2">
+      <circle cx="360" cy="113" r="4.5" />
+      <circle cx="333" cy="182" r="5.5" />
+    </g>
+    <circle cx="272" cy="133" r="5.5" fill="#253a57" />
+    <g stroke="#253a57" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M271 144 L269 156" stroke-width="10" />
+      <path d="M259 154 L263 145 L271 143 L278 151 L284 150 M269 156 L278 164 L282 177 M269 156 L264 170 L255 175" stroke-width="5" />
+    </g>
   </g>
 
   <!-- GlassGround: a target on a phone viewed through the camera -->
@@ -478,17 +496,19 @@
   <g text-anchor="middle">
     <text x="440" y="31" class="rf-h">EventBridgeVLM</text>
     <text x="440" y="48" class="rf-t">Scene changes trigger color frames</text>
-    <text x="250" y="242" class="rf-h">RadioLens</text>
+    <text x="250" y="242" class="rf-h">RadioLens &amp; RadioSight</text>
     <text x="630" y="242" class="rf-h">GlassGround</text>
   </g>
 </svg>
 
-<figcaption>RadioLens overlays Wi-Fi coverage on a room. GlassGround tests whether an agent can find a button from the wearer's point of view.</figcaption>
+<figcaption>On the left, RadioLens maps signal strength in color. The solid line shows a reflected path that RadioSight can use when someone blocks the direct path. On the right, GlassGround tests whether an agent can locate a button on a phone.</figcaption>
 </figure>
 
 <p><strong>Efficient AI on glasses.</strong> Capturing and processing video continuously drains a small battery. EventBridgeVLM uses a low-power event camera to track changes in the scene and trigger a color image only when needed. The changes between images also tell the vision-language model what moved.</p>
 
 <p><strong>Making radio signals visible.</strong> With RadioLens, you can see wireless coverage overlaid on the room around you. As you walk through the room, you can spot where the signal weakens and see how those areas line up with walls and furniture.</p>
+
+<p><strong>Environment-aware communication.</strong> RadioSight uses cameras and head tracking on smart glasses to follow the wearer and nearby people. An edge server aligns these observations with radio measurements in a <em>radio twin</em> of the room. If someone is about to block the direct 28 GHz signal, the twin predicts which reflected path can carry it. The network can then switch beams before the connection weakens.</p>
 
 <p><strong>AI agents on glasses.</strong> A graphical user interface (GUI) agent looking through glasses often sees a phone screen at an angle or through glare. GlassGround pairs these camera views with screenshots of the same tasks. We use those pairs to measure and improve how accurately an agent can locate the button or icon you need. Our broader goal is to build agents that can guide you through tasks across devices and in the physical world.</p>
 
@@ -498,6 +518,7 @@
   <ul>
     <li><em>Low-power vision</em> — <a href="https://arxiv.org/abs/2612.03156">EventBridgeVLM</a> (arXiv preprint, 2026)</li>
     <li><em>Radio visualization</em> — <a href="https://dl.acm.org/doi/abs/10.1145/3860945.3860948">RadioLens</a> (ACM GetMobile, 2026)</li>
+    <li><em>Environment-aware mmWave communication</em> — <a href="https://pervasive-intelligence-lab.github.io/radiosight/">RadioSight</a> (ACM MobiCom, 2026)</li>
     <li><em>GUI grounding</em> — <a href="https://arxiv.org/abs/2611.33760">GlassGround</a> (arXiv preprint, 2026)</li>
   </ul>
 </div>
