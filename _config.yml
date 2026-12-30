@@ -7,6 +7,7 @@ description: >-
   University of Georgia, working on mobile computing, wireless systems, and AI.
 url: "https://anplus.github.io"
 baseurl: ""
+google_tag_id: "GTM-WJSVD7VB"
 
 # Social links (used in the home sidebar) ------------------------------------
 scholar_url: "https://scholar.google.com/citations?user=RnYRx7cAAAAJ"

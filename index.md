@@ -77,5 +77,5 @@ My recent research is organized around the following directions (see [Publicatio
 <div class="sponsor-logos">
   <a href="https://www.nsf.gov/" title="U.S. National Science Foundation (NSF)"><img src="/assets/img/logo-nsf.png" width="60" height="60" alt="U.S. National Science Foundation (NSF)"></a>
   <a href="https://lambda.com/" title="Lambda"><img src="/assets/img/logo-lambda.svg" width="138" height="30" alt="Lambda"></a>
-  <a href="https://sra.samsung.com/" title="Samsung Research America (SRA)"><img src="/assets/img/logo-samsung-sra.svg" width="320" height="25" alt="Samsung Research America (SRA)"></a>
+  <a href="https://sra.samsung.com/" title="Samsung Research America (SRA)"><img src="/assets/img/logo-samsung-sra.png" width="112" height="60" alt="Samsung Research America (SRA)"></a>
 </div>
