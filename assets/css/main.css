@@ -148,8 +148,8 @@ a.chip:hover { background: var(--accent); color: #fff; text-decoration: none; }
 .news-scroll { scrollbar-width: thin; }
 .news-table { width: 100%; border-collapse: collapse; }
 
-/* --- collaborators ---------------------------------------------------------- */
-.collab-logos {
+/* --- collaborators and sponsors --------------------------------------------- */
+.collab-logos, .sponsor-logos {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -165,6 +165,10 @@ a.chip:hover { background: var(--accent); color: #fff; text-decoration: none; }
   transition: opacity 0.2s ease;
 }
 .collab-logos a:hover img { opacity: 1; }
+.sponsor-logos { column-gap: 2.25rem; }
+.sponsor-logos a { max-width: 100%; }
+.sponsor-logos img { display: block; max-width: 100%; height: auto; }
+
 .news-table td { padding: 0.35rem 0; vertical-align: top; border: none; }
 .news-table td.date {
   width: 7.5rem;
