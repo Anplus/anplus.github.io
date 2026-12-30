@@ -165,8 +165,8 @@ a.chip:hover { background: var(--accent); color: #fff; text-decoration: none; }
   transition: opacity 0.2s ease;
 }
 .collab-logos a:hover img { opacity: 1; }
-.sponsor-logos { column-gap: 2.25rem; }
-.sponsor-logos a { max-width: 100%; }
+.sponsor-logos { flex-wrap: nowrap; column-gap: min(5%, 2.25rem); }
+.sponsor-logos a { min-width: 0; }
 .sponsor-logos img { display: block; max-width: 100%; height: auto; }
 
 .news-table td { padding: 0.35rem 0; vertical-align: top; border: none; }
