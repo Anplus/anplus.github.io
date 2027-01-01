@@ -35,6 +35,9 @@
   groups:
     - label: "AI for Indoor Localization"
       works:
+        - name: "AirLog"
+          venue: "arXiv'26"
+          url: "https://arxiv.org/abs/2609.31864"
         - name: "LocGPT"
           venue: "MobiSys'24"
         - name: "iArk"

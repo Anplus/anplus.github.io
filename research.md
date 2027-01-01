@@ -31,7 +31,7 @@ Learning also reaches into the core functions of a radio. We use generative mode
 - *Agentic networks* — [AutoNetSim](https://pervasive-intelligence-lab.github.io/agentic-sionna/) (ICNP'26)
 - *Radio twins and neural RF fields* — [NeRF2](https://xpengzhao.github.io/NeRF2/) (MobiCom'23), [RadioSight](https://pervasive-intelligence-lab.github.io/radiosight/) (MobiCom'26), RadioTwin (DySPAN'25), RIS-NeRF2 (INFOCOM'25 / TMC'26)
 - *Multi-band measurements* — [RF Rendering Benchmark](https://arxiv.org/abs/2612.08298) (arXiv preprint, 2026)
-- *AI for localization* — LocGPT (MobiSys'24), [iArk](https://www.youtube.com/watch?v=-zrk6UHad0w) (MobiSys'20)
+- *AI for localization* — [AirLog](https://arxiv.org/abs/2609.31864) (arXiv preprint, 2026), LocGPT (MobiSys'24), [iArk](https://www.youtube.com/watch?v=-zrk6UHad0w) (MobiSys'20)
 - *AI for communication* — [G-Wave](https://arxiv.org/abs/2611.29885) (waveform discovery, arXiv'26), XiTuXi (SenSys'23), Transfer Beamforming (INFOCOM'23), ColiCode (MobiCom'21)
 </div>
 

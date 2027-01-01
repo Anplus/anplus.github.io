@@ -44,6 +44,13 @@
   year: 2026
   paper_url: "https://arxiv.org/abs/2611.33760"
 
+- title: "AirLog: Store-Level Indoor Life Logging Made Easy"
+  authors: "Zihui Yun, Jiaying Du, Yue Yu, Zhewei Liu, Zhen Xiang, Longfei Shangguan, Zhenlin An"
+  venue: "arXiv"
+  where: "arXiv preprint"
+  year: 2026
+  paper_url: "https://arxiv.org/abs/2609.31864"
+
 # ---- 2027 -------------------------------------------------------------------
 - title: "Reading the Sky to Forecast the Ground: Physics-Informed Link-State Forecasting for LEO Networks at Any Location"
   authors: "Yunxiang Chi, Zhenlin An, Longfei Shangguan, Kyle Jamieson"
